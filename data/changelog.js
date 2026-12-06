@@ -3,6 +3,12 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.3.0', date: '2026-12-06', title: 'Sidebar button and full screen',
+    items: [
+      { type: 'feature', text: 'On iPad and computers, a new sidebar button sits at the left of the top bar: press once to hide the menu, again for full screen (top bar, menu and bottom tabs hidden, the page across the whole screen), and the round button in the top-right corner or Esc brings everything back. The menu now stays open beside the page from 1000px wide, Recent pages show at the top of it on computers too, and Ctrl+\\ (Cmd+\\ on a Mac) presses the sidebar button.' }
+    ]
+  },
+  {
     version: '0.2.8', date: '2026-11-19', title: 'Handout fix: the ɣ sound sign',
     items: [
       { type: 'correction', text: 'PDF handouts showed a box instead of ɣ (the sign for the Aklanon e sound) in the Say column of the Sounds and spelling lesson: the PDF font had no such letter. The small marks font now includes it.' }

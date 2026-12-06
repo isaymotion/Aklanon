@@ -4,7 +4,7 @@
 
 *Mag-istorya kita* means "let's talk" in Aklanon. This web app teaches Aklanon (Akeanon / Inakeanon) to a psychiatrist who will see patients in Kalibo, Aklan, with a training track for the psychiatric interview. It is the sister app of [Usap Tayo](https://isaymotion.github.io/Tagalog/) and runs on the same engine.
 
-**App created by Isabella Navarro, MD. Latest version November 2026. isaymotion@gmail.com**
+**App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com**
 
 Version **0.2.6** (2026-11-19); 0.1.0 (2026-11-08) was the first draft, an engine fork from Usap Tayo. It runs entirely in the browser, works offline after the first visit, and can be installed on phones and desktops.
 
@@ -122,4 +122,4 @@ Semver `x.y.z`, the same in `data/app-meta.js`, the newest `data/changelog.js` e
 
 ## Attribution
 
-App created by Isabella Navarro, MD. Latest version November 2026. isaymotion@gmail.com
+App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
