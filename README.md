@@ -9,3 +9,5 @@
 - `lesson_pdf.py <lesson id>` downloads a lesson handout PDF to /tmp/<id>.pdf (check with pdftotext / pdftoppm).
 - `numplay.py` plays the #/numbers quiz and clinic tabs at 390 and 1280 px; screenshots to /tmp/numbers-*.png.
 - `new_drills.py [fixture]` exercises transform, pairs, context, unit review and gap sets; with an argument it injects `fixture.js` (fake data) first.
+
+- `tools/unlisted_words.js <app clone> [section ids…]` (0.3.2): prints the tokens in those sections' Aklanon phrase and reply lines that are not dictionary headwords or roots; feed doubtful roots to verify_dict.py.
