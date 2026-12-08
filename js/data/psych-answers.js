@@ -100,7 +100,7 @@ window.PSYCH_ANSWERS = {
       ['Indi ako makapokus.', 'I can\'t concentrate.'],
       ['Paeas-anon lang ako sa pamilya ko.', 'I\'m just a burden to my family.', 'Worthlessness; screen suicide risk now.'],
       ['Owa eon it paglaom.', 'There is no hope anymore.', 'Hopelessness; screen suicide risk now.'],
-      ['Permi ako nagahibi.', 'I cry all the time.']
+      ['Permi ako nagatangis.', 'I cry all the time.']
     ],
     suicide: [
       ['Owa ako it amo ria nga isip.', 'I have no such thoughts.'],

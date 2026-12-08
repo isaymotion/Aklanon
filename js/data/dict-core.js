@@ -291,7 +291,7 @@ Inakeanon|the Aklanon language|n|places|||Aklanon
 Akeanon|Aklanon (person)|n|places||SR ~p. 42.|Aklanon
 Kalibo|Kalibo|n|places||SR ~p. 122 (capital municipality of Aklan).|Kalibo
 aswang|aswang (folk monster)|n|folk||Z.|aswang
-kulam|sorcery|n|folk||Z.|kulam
+kulam|sorcery|n|folk||⚑ Not found in SR or Zorc (the earlier "Z." was wrong, 0.3.2); Tagalog, but patients may use it. Aklanon: barang (SR ~p. 86).|kulam
 mueto|ghost|n|folk||SR ~p. 263 (mueto'); SR marks multo as Tagalog. "makasubeang kamo it mueto sa daean".|multo
 ingkanto|enchanted being|n|folk||Z.|engkanto
 pasma|folk illness from heat/cold exposure|n|folk||Z.|pasma
@@ -719,4 +719,11 @@ pakaon|feed|v|daily|kaon|SR ~p. 126 (CV; Pakan-a ro eapsag = Feed the baby).|pak
 hingit|feed by hand or spoon|v|daily||SR ~p. 221 (RV1).|subuan
 baston|walking stick, cane|n|daily||SR ~p. 89 [Sp].|tungkod
 usoy|look for, search for|v|verbs||SR ~p. 284 (RV1); SR marks pangita and sagap as Hiligaynon with Akl: usoy.|hanapin
+# Part 8, 2026-12-09 (0.3.2): words used in the depression and psychosis conversations, each checked against SR before use.
+masunson|often; frequently|adv|time||SR ~p. 258 (masunsun; syn. masigin). Sa masunson = usually ◌. madalas is Tagalog and not in SR.|madalas
+hinali|suddenly; immediately|adv|time||SR ~p. 155 (hinali'; syn. gulpi).|bigla
+amat-amat|little by little; slowly|adv|time|amat|SR ~p. 52 (amat RV1 = do bit by bit; kon amat = sometimes).|unti-unti
+bugtaw|be awake; wake up|v|daily||SR ~p. 105 (RV6; opp. tueog). nagabugtaw = wakes up.|gising
+tinguha|try hard; attempt|v|verbs||SR ~p. 378 (RV1). nagtinguha = tried, attempted.|tangka
+sigurado|certainly; sure|adv|basics||SR ~p. 341 [Sp] (modal particle; Z p. 207).|sigurado
 `);

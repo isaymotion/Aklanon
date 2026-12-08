@@ -55,7 +55,7 @@ window.PSYCH_SECTIONS = [
     { en: 'Is it hard to concentrate, for example when reading or watching TV?', f: 'Mabudlay kamo mag-pokus, halimbawa kon nagabasa ukon nagatan-aw it TV?', c: 'Mabudlay ka mag-pokus, halimbawa kon nagabasa ukon nagatan-aw TV?' },
     { en: 'Do you feel guilty or feel that you are a burden?', f: 'Nagabatyag kamo nga may saea kamo, ukon nga paeas-anon kamo it iba?', c: 'Nagabatyag ka nga may saea ka, ukon nga paeas-anon ka it iba?' },
     { en: 'Do you feel worthless or hopeless?', f: 'Nagabatyag kamo nga owa kamo it pueos, ukon owa eon it paglaom?', c: 'Nagabatyag ka nga owa ka it pueos, ukon owa eon it paglaom?' },
-    { en: 'Do you cry more than usual?', f: 'Mas madalas kamo maghibi kaysa sadto?', c: 'Mas madalas ka maghibi kaysa sadto?' },
+    { en: 'Do you cry often these days?', f: 'Masunson kamo nagatangis makaron?', c: 'Masunson ka nagatangis makaron?', n: 'Cry = tangis (SR); hibi is Hiligaynon. Often = masunson (SR ~p. 258). Corrected 0.3.2.' },
     { en: 'On most days, how many hours do you sleep?', f: 'Sa masunson, pila ka oras ro tueog ninyo?', c: 'Pila ka oras ro tueog mo kada gabii?' }
   ]
 },

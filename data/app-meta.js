@@ -3,9 +3,9 @@ window.APP_META = {
   name: 'Mag-istorya Kita',
   short: 'Mag-istorya Kita',
   tagline: 'Aklanon for the psychiatric interview',
-  version: '0.3.1',
+  version: '0.3.2',
   repo: 'Aklanon',
-  updated: 'November 2026',
+  updated: 'December 2026',
   author: 'Isabella Navarro, MD',
   email: 'isaymotion@gmail.com',
   attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'

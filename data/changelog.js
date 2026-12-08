@@ -3,6 +3,15 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.3.2', date: '2026-12-09', title: 'Two more worked consultations: depression and psychosis',
+    items: [
+      { type: 'content', text: 'Two new Conversations lessons (45 in all), also listed under Psychiatry: a first visit with a woman who is always sad (sleep, appetite, interest, guilt, then the suicide questions, a plan and a follow-up date), and a first visit with a young man who hears voices (his mother\'s history, then voices, commands, persecution, bewitchment and how sure he is, asked alone). Every line comes from the existing sections and is marked as a draft.' },
+      { type: 'content', text: '6 dictionary entries checked against Salas Reyes et al.: masunson (often), hinali (suddenly), amat-amat (little by little), bugtaw (be awake), tinguha (try, attempt), sigurado.' },
+      { type: 'correction', text: 'Cry is tangis in Aklanon; hibi is Hiligaynon. The depression question "Do you cry more than usual?" is now Masunson kamo nagatangis makaron? (madalas and kaysa are not in the Aklanon dictionary), and the reply is Permi ako nagatangis.' },
+      { type: 'correction', text: 'kulam (sorcery) was marked as attested but is not in Salas Reyes or Zorc: it is now flagged ⚑. The attested Aklanon word is barang (to be bewitched), used in the new psychosis lesson.' }
+    ]
+  },
+  {
     version: '0.3.1', date: '2026-12-08', title: 'Older adults section, four new lessons, numbers drill',
     items: [
       { type: 'content', text: 'New section Older adults, 18 phrases: greeting the older person first and slowly, then with the caregiver (onset and course of forgetting, repeating questions, getting lost, bathing, eating and the toilet, who handles money and medicines, falls and dizziness, night confusion, seeing or hearing things, theft accusations, illnesses and medicines, hearing and sight), then alone with the older person (loneliness, wishing to be dead, shouting, hitting or use of their money or pension, being left without food or medicine, who should decide for them), and the caregiver\'s own strain. 11 likely replies on the point board.' },
