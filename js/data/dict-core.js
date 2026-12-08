@@ -221,7 +221,7 @@ kaon|eat|v|verbs||Z. nagkaon, nagakaon, magakaon.|kain
 inom|drink|v|verbs|||inom
 tueog|sleep|v|verbs||matueog, nakatueog.|tulog
 kita|see|v|verbs||Z (kita').|kita
-bati|hear|v|verbs||Not confirmed in SR (bati(h) [Sp] there = to blend).|dinig
+bati|hear; perceive, sense|v|verbs||SR ~p. 90 (bati', RV3; cf. batyag). nababatian = can hear, is heard. A separate bati(h) [Sp] = blend.|dinig
 hambae|speak; say|v|verbs|||salita
 istorya|talk; converse|v|verbs||mag-istorya.|usap
 sugid|tell; relate; reveal|v|verbs||SR ~p. 33, 322 (Akl for Spanish reporte). Sugidi ako = tell me; isugid = to tell (something).|sabi; kuwento
@@ -327,7 +327,7 @@ ginakueba-an|be seized by fear; feel nervous|v|emotions|kueba|SR ~p. 139 "Ginaku
 ginakabalak-an|the thing worried about|v|emotions|balaka|Ano ro ginakabalak-an mo? = What do you worry about?|inaalala
 kahadlok|fear; being afraid|n|emotions|hadlok|SR ~p. 201. ginhadlukan = was seized by fear (draft form).|takot
 butang|thing; matter|n|daily||Z root list. Abo nga butang = many things.|bagay
-gamay|small; little|adj|quantity||gagmay = small (plural). Gamay lang = just a little.|maliit
+gamay|small; little ⚑|adj|quantity||⚑ Not found in SR with this meaning (SR gamay = tentacle); sangkiri (a little bit) is attested. Widely understood in the Visayas; check with a Kalibo speaker. Gamay lang = just a little.|maliit
 gagmay|small (plural)|adj|quantity|gamay|Bisan gagmay lang = even small ones.|maliliit
 kontrol|control|n|mind||SR ~p. 145 [Eng] (kontrol = to control).|kontrol
 budlay|difficulty; exhaustion|n|adjectives||SR ~p. 102 (budlay ST = be exhausted; find difficult). mabudlay = hard.|hirap
@@ -709,4 +709,14 @@ bakuna|vaccinate|v|health||SR ~p. 71 (RV3).|bakuna
 kurot|pinch|v|verbs||SR ~p. 147 (RV1); sangkurot = a little bit (Z).|kurot
 binata|young man; bachelor|n|people||SR ~p. 89 (binata', syn. soltero).|binata
 gamit|use; thing, article|v|verbs||SR ~p. 191 (RV1 = use; n. = article, thing).|gamit
+# Part 7, 2026-12-08 (0.3.1): older adults, each checked against SR before use.
+mulianon|senile; old and forgetful|adj|mind|lipat?|SR ~p. 263 (OCR mulianon; spelling normalised ⚑).|ulyanin
+gueang|grow old, get older|v|people||SR ~p. 196 (RV6). magueang = old (person).|tumanda
+taeang|go astray; get lost; take the wrong way|v|verbs||SR ~p. 360 (RV4). nataeang = got lost ◌.|ligaw
+kasilyas|toilet|n|daily||SR ~p. 130 [Sp]; native pandihe-an.|kubeta; CR
+pinsyon|pension|n|daily||SR ~p. 307 [Sp]; pinsyonado = pensioner.|pensyon
+pakaon|feed|v|daily|kaon|SR ~p. 126 (CV; Pakan-a ro eapsag = Feed the baby).|pakainin
+hingit|feed by hand or spoon|v|daily||SR ~p. 221 (RV1).|subuan
+baston|walking stick, cane|n|daily||SR ~p. 89 [Sp].|tungkod
+usoy|look for, search for|v|verbs||SR ~p. 284 (RV1); SR marks pangita and sagap as Hiligaynon with Akl: usoy.|hanapin
 `);

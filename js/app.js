@@ -51,6 +51,7 @@
     [/^\/daily$/, V.daily, 'drills'],
     [/^\/vocab$/, V.vocab, 'vocab'],
     [/^\/vocab\/(?<mode>[\w-]+)$/, V.vocabMode, 'vocab'],
+    [/^\/numbers$/, V.numbers, 'numbers'],
     [/^\/psych$/, V.psych, 'psych'],
     [/^\/psych\/s\/(?<id>[\w-]+)$/, V.psychSection, 'psych'],
     [/^\/psych\/listen$/, V.psychListen, 'psych'],
@@ -62,7 +63,7 @@
     [/^\/new$/, V.whatsnew, 'new'],
     [/^\/about$/, V.about, 'about']
   ];
-  const TITLES = { home: '', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
+  const TITLES = { home: '', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', numbers: 'Numbers, dates and time', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
 
   /* ---------- Navigation: one grouped list for the desktop rail, the phone drawer (More) and the #/more page ----------
      [key, href, label, icon]. Group labels are shell strings (data/strings.js); item labels are the app's own. */
@@ -173,7 +174,8 @@
       T('#/daily', 'A few minutes · about 10 questions', 'Daily mix', App.dailyToday && App.dailyToday() != null ? 'Done today: ' + App.dailyToday() + '%. Go again for a new set.' : 'Two words, then one question from each of several drills.') + '</div>' +
       '<h2 style="margin-top:18px">Grammar drills</h2><div class="notice warn" style="margin-bottom:10px">' + esc(LANG.draftShort || '') + '</div><div class="grid">' + (App.drillTiles ? App.drillTiles() : '') +
       T('#/drills/handout', 'Print', 'Drills handout', 'A worksheet from the drills, with an answer key.') + '</div>' +
-      '<h2 style="margin-top:18px">Vocabulary</h2><div class="grid">' + (App.vocabTiles ? App.vocabTiles() : '') + '</div>' +
+      '<h2 style="margin-top:18px">Vocabulary</h2><div class="grid">' + (App.vocabTiles ? App.vocabTiles() : '') +
+      ((window.AKL_NUMBERS || {}).groups ? T('#/numbers', 'Read · Reverse · Listen', 'Numbers, dates and time', 'Ages, doses, dates and clock times, with a clinic quiz.') : '') + '</div>' +
       '<h2 style="margin-top:18px">Clinical</h2><div class="grid">' +
       T('#/psych/listen', 'Listen', 'Listening drill', 'Hear a reply, choose the meaning.') +
       T('#/psych/point', 'Bedside', 'Point board', 'Rehearse the replies a patient can tap.') +
@@ -191,7 +193,7 @@
   };
   routes.push([/^\/more$/, V.more, 'more']);
   routes.push([/^\/practice$/, V.practice, 'practice']);
-  const MORE_KEYS = ['dict', 'drills', 'vocab', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
+  const MORE_KEYS = ['dict', 'drills', 'vocab', 'numbers', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
 
   /* ---------- Header height -> --top (the search drops to a second row on phones) ---------- */
   function setTopVar() { const h = $('.topbar'); if (h) root.style.setProperty('--top', h.offsetHeight + 'px'); }

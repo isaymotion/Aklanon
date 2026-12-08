@@ -215,6 +215,19 @@ window.PSYCH_ANSWERS = {
       ['May nagkameot it akong eawas.', 'Someone touched my body.', 'Possible abuse: who, when, safety now; WCPD and DSWD.'],
       ['Nakahuna-huna ako nga gusto ko eon mapatay.', 'I have thought that I want to die.', 'Suicidal ideation: plan, means, attempts; tell the parent.']
     ],
+    elderly: [
+      ['Ako ro nagaatipan kana.', 'I am the one who looks after him.', 'Main caregiver: ask about strain and help.'],
+      ['Hinay-hinay, mga daywa ka dag-on eon.', 'Slowly, about two years now.', 'Gradual course: think of dementia.'],
+      ['Dayon lang, kahapon.', 'All at once, yesterday.', 'Sudden change: delirium or stroke until proven otherwise.'],
+      ['Ginabalik-balik na ro pareho nga pamangkot.', 'He asks the same question again and again.', 'Recent memory loss.'],
+      ['Nataeang imaw sa gwa.', 'He got lost outside.', 'Wandering: safety, ID bracelet, supervision.'],
+      ['Nahueog imaw kahapon.', 'He fell yesterday.', 'Check for head injury, fracture, drug causes.'],
+      ['Indi imaw makatueog kon gabii.', 'He cannot sleep at night.', 'Ask about night confusion and sedatives used.'],
+      ['Nagahambae imaw nga may nagatakab it anang kwarta.', 'He says someone is stealing his money.', 'Theft delusion, or real financial abuse: ask both.'],
+      ['Mingaw ako. Sa abroad ro akong mga unga.', 'I am lonely. My children are abroad.', 'Isolation; screen depression and suicide.'],
+      ['Mas mayad pa kon patay eon ako.', 'It would be better if I were dead.', 'Suicidal ideation: plan, means; safety now.'],
+      ['Nagaoy eon ako. Owa it nagabulig kakon.', 'I am tired. No one helps me.', 'Caregiver strain: respite, support, her own mood.']
+    ],
     closing: [
       ['Owa ako it pangutana.', 'I have no questions.'],
       ['Pila ro bayad it bueong?', 'How much does the medicine cost?', 'Cost barrier; discuss generics or free supply.'],

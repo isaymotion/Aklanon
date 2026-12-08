@@ -3,6 +3,16 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.3.1', date: '2026-12-08', title: 'Older adults section, four new lessons, numbers drill',
+    items: [
+      { type: 'content', text: 'New section Older adults, 18 phrases: greeting the older person first and slowly, then with the caregiver (onset and course of forgetting, repeating questions, getting lost, bathing, eating and the toilet, who handles money and medicines, falls and dizziness, night confusion, seeing or hearing things, theft accusations, illnesses and medicines, hearing and sight), then alone with the older person (loneliness, wishing to be dead, shouting, hitting or use of their money or pension, being left without food or medicine, who should decide for them), and the caregiver\'s own strain. 11 likely replies on the point board.' },
+      { type: 'content', text: 'Four new lessons (43 in all): Words: children, school and growing up; Words: old age, memory and caregiving; and a new Conversations unit with two worked first visits (a mother and her son; an older woman and her daughter), also listed under Psychiatry.' },
+      { type: 'feature', text: 'Numbers, dates and time (Practice): learn native numbers, Spanish numbers, the clock, days, months and dates, and how many / how often / how long, then quiz them (read, reverse, listen with the Filipino fallback voice) or answer questions about clinic sentences such as Tigsambato kada aga ag kada gabii. One numbers question joins the daily mix.' },
+      { type: 'content', text: '9 dictionary entries checked against Salas Reyes et al.: mulianon (senile), gueang, taeang (get lost), kasilyas, pinsyon, pakaon, hingit, baston, usoy (look for; SR marks pangita as Hiligaynon). magueang now also gives old, elderly; bati (hear) is now confirmed in SR.' },
+      { type: 'correction', text: 'Feed is pakan-a, not pakaona (SR: Pakan-a ro eapsag): fixed in the causative lesson and the pa- drill. gamay (small) is flagged ⚑: SR has it only as tentacle; sangkiri is the attested a little.' }
+    ]
+  },
+  {
     version: '0.3.0', date: '2026-12-06', title: 'Sidebar button and full screen',
     items: [
       { type: 'feature', text: 'On iPad and computers, a new sidebar button sits at the left of the top bar: press once to hide the menu, again for full screen (top bar, menu and bottom tabs hidden, the page across the whole screen), and the round button in the top-right corner or Esc brings everything back. The menu now stays open beside the page from 1000px wide, Recent pages show at the top of it on computers too, and Ctrl+\\ (Cmd+\\ on a Mac) presses the sidebar button.' }

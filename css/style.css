@@ -552,3 +552,24 @@ html.focus-mode main { padding-top: calc(22px + env(safe-area-inset-top, 0px)); 
 .focus-exit:focus-visible { outline: 3px solid var(--gold, #8EC2FF); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .focus-exit { transition: none; } }
 @media print { .focus-exit { display: none !important; } }
+
+/* Numbers, dates and time (#/numbers, js/numbers.js). Tabs reuse .cz-tabs; colours from :root, so light and dark both work. */
+.num-bar { gap: 8px; margin-bottom: 12px; }
+.num-grp { flex: 1 1 220px; max-width: 320px; }
+.num-grp select.input { margin-top: 2px; }
+.num-note { margin-bottom: 10px; }
+.num-warn { margin: 0 0 10px; }
+.num-table td { vertical-align: middle; }
+.num-table .num-label { font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; }
+.num-table .num-read { font-size: 1.05rem; overflow-wrap: anywhere; }
+.num-table .num-say { width: 48px; text-align: right; }
+.num-table tr.num-irr td { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.num-table tr.num-irr td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.num-table tr.num-playing td { background: color-mix(in srgb, var(--sand) 22%, var(--surface)); }
+.num-pill { font-size: .7rem; font-weight: 600; vertical-align: middle; white-space: nowrap; }
+#numq .opt, #numcq .opt { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 420px) { .num-table th, .num-table td { padding: 7px 6px; } .num-grp { max-width: none; } }
+.cz-tabs { margin-bottom: 12px; }
+.cz-tabs a { display: inline-flex; align-items: center; min-height: 40px; border: 1px solid var(--rule); border-radius: 20px; background: var(--surface); padding: 0 16px; color: var(--ink); text-decoration: none; font: 600 .92rem/1.15 var(--sans); }
+.cz-tabs a:hover { border-color: var(--ink-3); }
+.cz-tabs a.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }

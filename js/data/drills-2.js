@@ -179,7 +179,7 @@ window.DRILL_GAPS.push(
   { q: '____ ako it baeay.', en: 'I will have a house built.', a: 'Magapaobra', opts: ['Magapaobra', 'Magaobra', 'Nagpaobra'], set: 'caus', why: 'maga- + pa- + obra (Z p. 99).' },
   { q: '____ ko kamo sa ospital.', en: 'I will send you to the hospital.', a: 'Ipadaea', opts: ['Ipadaea', 'Idaea', 'Gindaea'], set: 'caus', why: 'padaea = send (Z p. 99); i- puts the one sent in focus. ◌' },
   { q: '____ eon kami.', en: 'We are going home now.', a: 'Pauli', opts: ['Pauli', 'Pakaon', 'Pakita'], set: 'caus', why: 'pa- + place or direction = go there: pauli go home (Z p. 105).' },
-  { q: '____ ninyo ro eapsag.', en: 'Feed the baby.', a: 'Pakaona', opts: ['Pakaona', 'Kaona', 'Pakita'], set: 'caus', why: 'pakaon = feed (pa + kaon, Z p. 99), command -a. ◌' },
+  { q: '____ ninyo ro eapsag.', en: 'Feed the baby.', a: 'Pakan-a', opts: ['Pakan-a', 'Kan-a', 'Pakita'], set: 'caus', why: 'SR ~p. 126: Pakan-a ro eapsag (pakaon + -a squeezes to pakan-a, like kan-on).' },
   // statives
   { q: '____ ako.', en: 'I\'m hungry.', a: 'Nagutom', opts: ['Nagutom', 'Gutom', 'Magutom'], set: 'stat', why: 'Tagalog Gutom ako is Aklanon Nagutom ako (Z p. 121).' },
   { q: '____ ako sa akong igkampud.', en: 'I\'m angry with my cousin.', a: 'Naakig', opts: ['Naakig', 'Akig', 'Maakig'], set: 'stat', why: 'Zorc p. 123.' },

@@ -529,7 +529,7 @@ window.LESSONS = [
 <p>"Mother had Lito buy candy for Maria": <i>Nagpabakae si Nanay kay Lito it dulsi para kay Maria</i> (causer in focus) · <i>Ginpabakae ni Nanay si Lito it dulsi</i> (agent in focus) · <i>Ginpabakean ni Nanay kay Lito it dulsi si Maria</i> (beneficiary in focus). You only need the first two patterns: <b>nagpa-</b> (I had someone…) and <b>ginpa-</b> (someone was made to…).</p>
 <h3>pa- + place = go there (p. 105)</h3>
 <p><i>pauli</i> go home, <i>paeapit</i> approach, <i>paeayo</i> withdraw, <i>pabanwa</i> go to town, <i>pabukid</i> go to the hills, <i>paKalibo</i> go to Kalibo: <i>Pauli eon kami.</i> We are going home now.</p>
-<div class="note">Referral sentences ◌: <i>Ipadaea ko kamo sa ospital.</i> I will send you to the hospital. <i>Papahuwaya anay imaw.</i> Let him rest first. <i>Pakaona imaw it gamay.</i> Have him eat a little. <i>Ipaadto ninyo imaw sa RHU hin-aga.</i> Have him brought to the RHU tomorrow. Note that <i>pa-</i> says nothing about force: for "forced" Zorc suggests <i>pilit</i> or <i>sugo</i> (p. 99).</div>`,
+<div class="note">Referral sentences ◌: <i>Ipadaea ko kamo sa ospital.</i> I will send you to the hospital. <i>Papahuwaya anay imaw.</i> Let him rest first. <i>Pakan-a imaw it sangkiri.</i> Have him eat a little (SR ~p. 126: Pakan-a ro eapsag). <i>Ipaadto ninyo imaw sa RHU hin-aga.</i> Have him brought to the RHU tomorrow. Note that <i>pa-</i> says nothing about force: for "forced" Zorc suggests <i>pilit</i> or <i>sugo</i> (p. 99).</div>`,
   quiz: [
     ['"Pakaon" means:', ['eat a lot', 'feed; have someone eat', 'food', 'eat together'], 1, 'pa- before the root makes a causative: the subject has or lets someone else do the action (p. 99).'],
     ['"Ipatawag mo ro doktor" means:', ['Call the doctor yourself.', 'Have the doctor called.', 'The doctor called you.', 'Do not call the doctor.'], 1, 'Zorc p. 105.'],
@@ -1577,6 +1577,200 @@ window.LESSONS = [
     ['"Tigdaywa" means:', ['twenty', 'two at a time, two each', 'the second', 'twice'], 1, 'tig- + number = N at a time (Z p. 184).'],
     ['The dictionary\'s question for someone\'s age is:', ['Pila ka dag-on ka?', 'Pila ro imong idad?', 'Ikapila ka?', 'Man-o ro imong edad?'], 1, 'SR D. 225: Pila ro imong idad?'],
     ['"Alas says e medya" is:', ['six in the morning', 'half past six', 'a quarter past six', 'six thirty-five'], 1, 'medya = half (SR D. 261); clock time uses Spanish numbers.']
+  ]
+},
+{
+  id: "vocab-children", level: "A2", unit: "Vocabulary", title: "Words: children, school and growing up",
+  summary: "Pregnancy and birth, milestones, school, behaviour, discipline and adolescence, for the children section.",
+  body: `
+<p>The words of the children and adolescents section, each checked in Salas Reyes et al. (SR) or Zorc (Z). Most mothers in Kalibo will use them with you; the school words are often Spanish or English loans.</p>
+<h3>Pregnancy, birth and the first years</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>mabdos</td><td>pregnant (SR: Akl for buntis)</td><td>buntis</td></tr>
+<tr><td>natawo</td><td>was born (Z p. 123)</td><td>ipinanganak</td></tr>
+<tr><td>partera</td><td>midwife (SR, Sp)</td><td>hilot, komadrona</td></tr>
+<tr><td>eapsag</td><td>baby, infant (SR)</td><td>sanggol</td></tr>
+<tr><td>unga</td><td>child</td><td>anak, bata</td></tr>
+<tr><td>pasuso</td><td>breastfeed (SR: Pasuswa ro eapsag)</td><td>pasusuhin</td></tr>
+<tr><td>pakaon</td><td>feed (SR: Pakan-a ro eapsag)</td><td>pakainin</td></tr>
+<tr><td>kamang</td><td>crawl (SR)</td><td>gumapang</td></tr>
+<tr><td>panaw</td><td>walk, go on foot (SR)</td><td>lumakad</td></tr>
+<tr><td>hambae</td><td>talk, speak</td><td>magsalita</td></tr>
+<tr><td>bakuna</td><td>vaccinate (SR)</td><td>bakuna</td></tr>
+<tr><td>eagnat</td><td>fever (Z)</td><td>lagnat</td></tr>
+</table>
+<h3>School and friends</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>eskwelahan</td><td>school (the building; SR eskuylahan)</td><td>paaralan</td></tr>
+<tr><td>nagaeskwela</td><td>goes to school (Kalibo; SR eskwela = student)</td><td>nag-aaral</td></tr>
+<tr><td>maestra / maestro</td><td>teacher (SR, Sp)</td><td>guro</td></tr>
+<tr><td>grado</td><td>grade, school year (SR: Sa ano ka nga grado?)</td><td>baitang</td></tr>
+<tr><td>pae-at</td><td>be absent (SR: Akl for absent)</td><td>lumiban</td></tr>
+<tr><td>amigo / amiga</td><td>friend (Z, Sp)</td><td>kaibigan</td></tr>
+<tr><td>hampang</td><td>play (SR); hampangan toy (Z)</td><td>maglaro; laruan</td></tr>
+<tr><td>sunlog</td><td>tease, kid (SR)</td><td>tuksuhin</td></tr>
+<tr><td>isigkaklasi</td><td>classmate (Z p. 136)</td><td>kaklase</td></tr>
+</table>
+<h3>Behaviour and discipline</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>masinueundon</td><td>obedient (SR)</td><td>masunurin</td></tr>
+<tr><td>sunod, tuman</td><td>obey, follow (SR)</td><td>sumunod</td></tr>
+<tr><td>ealis</td><td>disobey (SR)</td><td>sumuway</td></tr>
+<tr><td>bulingag</td><td>stubborn, hard-headed (SR)</td><td>matigas ang ulo</td></tr>
+<tr><td>eahog</td><td>naughty, mischievous (SR)</td><td>pilyo, malikot</td></tr>
+<tr><td>lilong, puril</td><td>tell a lie; a lie (SR)</td><td>magsinungaling; kasinungalingan</td></tr>
+<tr><td>takab</td><td>steal (SR)</td><td>magnakaw</td></tr>
+<tr><td>away</td><td>fight, quarrel (SR)</td><td>mag-away</td></tr>
+<tr><td>silot</td><td>punishment (SR; kastigo is Sp)</td><td>parusa</td></tr>
+<tr><td>hampak</td><td>spank, slap (SR)</td><td>paluin</td></tr>
+<tr><td>kurot</td><td>pinch (SR)</td><td>kurutin</td></tr>
+<tr><td>ihi</td><td>urinate (SR)</td><td>umihi</td></tr>
+<tr><td>tupay</td><td>have a nightmare (SR)</td><td>bangungutin</td></tr>
+</table>
+<h3>Adolescents</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>daeaga</td><td>young woman (SR)</td><td>dalaga</td></tr>
+<tr><td>binata</td><td>young man (SR)</td><td>binata</td></tr>
+<tr><td>nobyo / nobya</td><td>boyfriend / girlfriend (Z, Sp)</td><td>nobyo / nobya</td></tr>
+<tr><td>ginikanan</td><td>parents (SR)</td><td>magulang</td></tr>
+<tr><td>hipos</td><td>keep quiet, keep a secret (SR)</td><td>manahimik</td></tr>
+<tr><td>pilit</td><td>force (Z p. 99)</td><td>pilitin</td></tr>
+</table>
+<div class="note">Traps: <i>eskwela</i> in SR is the student, not the school; <i>kaklase</i>, <i>lawas</i> and <i>hilanat</i> are not in SR (use <i>isigkaklasi</i>, <i>eawas</i>, <i>eagnat</i>). <i>Buntis</i> is Tagalog: SR marks it <i>Akl: mabdos</i>.</div>`,
+  quiz: [
+    ["Tagalog \"buntis\" is which Aklanon word?", ["mabdos", "eapsag", "partera", "pasuso"], 0, "SR marks buntis as Tagalog with Akl: mabdos."],
+    ["In SR, \"eskwela\" means:", ["the school building", "a student", "a teacher", "a grade"], 1, "SR: eskwela (alt. of eskuyla) = student; the school is eskwelahan."],
+    ["\"Bulingag\" describes a child who is:", ["obedient", "stubborn", "sickly", "shy"], 1, "bulingag = stubborn, hard-headed (SR ~p. 107)."],
+    ["\"Kamang\" is:", ["crawl", "walk", "talk", "stand"], 0, "kamang = crawl on all fours (SR ~p. 123)."]
+  ]
+},
+{
+  id: "vocab-ageing", level: "A2", unit: "Vocabulary", title: "Words: old age, memory and caregiving",
+  summary: "Memory, falls, daily care, family and money, for the older adults section.",
+  body: `
+<p>The words of the older adults section. Speak to the older person first and use the respectful form (<i>kamo</i>, <i>ninyo</i>) with <i>Nay</i>, <i>Tay</i>, <i>Nong</i> or <i>Nang</i>.</p>
+<h3>Age, memory and the mind</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>magueang</td><td>old, elderly (of people; SR: Akl for damatan); also elder sibling</td><td>matanda</td></tr>
+<tr><td>gueang</td><td>grow old (SR)</td><td>tumanda</td></tr>
+<tr><td>mulianon</td><td>senile, old and forgetful (SR) ⚑</td><td>ulyanin</td></tr>
+<tr><td>lipat</td><td>forget (Z p. 123)</td><td>makalimot</td></tr>
+<tr><td>dumdum</td><td>remember (SR)</td><td>alalahanin</td></tr>
+<tr><td>kilaea</td><td>recognise, know a person (Z)</td><td>makilala</td></tr>
+<tr><td>taeang</td><td>go astray, get lost (SR)</td><td>maligaw</td></tr>
+<tr><td>hatabo</td><td>what happened (Z p. 107)</td><td>nangyari</td></tr>
+<tr><td>mingaw</td><td>lonely (Z p. 121)</td><td>nalulungkot, nangungulila</td></tr>
+<tr><td>baeo</td><td>widow, widower (SR)</td><td>biyuda, biyudo</td></tr>
+</table>
+<h3>The body and daily care</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>hueog</td><td>fall down (Z p. 118; SR)</td><td>mahulog, bumagsak</td></tr>
+<tr><td>hilo</td><td>feel dizzy, faint (SR)</td><td>mahilo</td></tr>
+<tr><td>bungoe</td><td>deaf (SR)</td><td>bingi</td></tr>
+<tr><td>bati</td><td>hear (SR)</td><td>marinig</td></tr>
+<tr><td>kita</td><td>see (Z)</td><td>makita</td></tr>
+<tr><td>paligos</td><td>bathe, give a bath (SR)</td><td>maligo, paliguan</td></tr>
+<tr><td>pakaon</td><td>feed (SR)</td><td>pakainin</td></tr>
+<tr><td>hingit</td><td>feed by hand or spoon (SR)</td><td>subuan</td></tr>
+<tr><td>kasilyas</td><td>toilet (SR, Sp)</td><td>kubeta, CR</td></tr>
+<tr><td>eubog</td><td>lie down (SR)</td><td>humiga</td></tr>
+<tr><td>bangon</td><td>get up out of bed (SR)</td><td>bumangon</td></tr>
+<tr><td>tindog</td><td>stand</td><td>tumayo</td></tr>
+<tr><td>baston</td><td>walking stick (SR, Sp)</td><td>tungkod</td></tr>
+</table>
+<h3>Family, care and money</h3>
+<table><tr><th>Aklanon</th><th>English</th><th>Tagalog</th></tr>
+<tr><td>atipan</td><td>take care of, look after (SR)</td><td>alagaan</td></tr>
+<tr><td>bantay</td><td>watch over; a watcher (SR)</td><td>bantay</td></tr>
+<tr><td>apo</td><td>grandchild (Z)</td><td>apo</td></tr>
+<tr><td>bisita</td><td>visit (SR)</td><td>dumalaw</td></tr>
+<tr><td>pinsyon</td><td>pension (SR, Sp)</td><td>pensyon</td></tr>
+<tr><td>kwarta</td><td>money</td><td>pera</td></tr>
+<tr><td>bueong</td><td>medicine</td><td>gamot</td></tr>
+</table>
+<div class="note">Greeting an older patient ◌: <i>Mayad nga aga, Nay. Hinay-hinay ako maghambae.</i> Good morning, Nay. I will speak slowly. A Kalibo family will often call the hired caregiver the <i>bantay</i>; SR has <i>manugbantay</i> for a guard.</div>`,
+  quiz: [
+    ["\"Magueang\", said of a person, means:", ["young", "old, elderly", "sick", "widowed"], 1, "SR gives Tagalog damatan (old) with Akl: magueang; it also means elder sibling."],
+    ["\"Nataeang imaw sa gwa\" means:", ["He fell outside", "He got lost outside", "He slept outside", "He waited outside"], 1, "taeang = go astray, get lost (SR ~p. 360)."],
+    ["Which word means \"feed by hand or spoon\"?", ["hingit", "paligos", "eubog", "pinsyon"], 0, "hingit (SR ~p. 221)."],
+    ["\"Bungoe\" means:", ["blind", "deaf", "lame", "dizzy"], 1, "bungoe = deaf (SR ~p. 110)."]
+  ]
+},
+{
+  id: "convo-children", level: "B1", unit: "Conversations", psych: true, title: "A first visit with a mother and her son",
+  summary: "A worked consultation: school absence and teasing, the mother's report, then the boy alone.",
+  body: `
+<p>A first visit put together from the children and adolescents section and its likely replies, so you can hear how the pieces fit. Doctor (Dr), mother (Nanay) and her son Jun, 12. Every line is a draft ◌ built from checked words; the respectful form is used with the mother, the everyday form with the boy.</p>
+<h3>With the mother</h3>
+<table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
+<tr><td>Dr</td><td>Mayad nga aga, Nay. Ano ro ngaean ku inyong unga? Pila eon ro anang idad?</td><td>Good morning. What is your child's name? How old is he now?</td></tr>
+<tr><td>Nanay</td><td>Si Jun. Dose anyos eon imaw.</td><td>Jun. He is twelve now.</td></tr>
+<tr><td>Dr</td><td>Ham-at ninyo imaw gindaea riya? Kan-o raya nag-umpisa?</td><td>Why did you bring him here? When did this start?</td></tr>
+<tr><td>Nanay</td><td>Permi imaw nagapae-at sa eskwelahan. Mga tatlo ka buean eon.</td><td>He is always absent from school. About three months now.</td></tr>
+<tr><td>Dr</td><td>Ano kuno ro hambae ku anang maestra?</td><td>What does his teacher say?</td></tr>
+<tr><td>Nanay</td><td>Ginasunlog imaw ku iba nga unga sa eskwelahan.</td><td>Other children at school tease him.</td></tr>
+<tr><td>Dr</td><td>Sa baeay, masinueundon imaw ukon bulingag?</td><td>At home, is he obedient or stubborn?</td></tr>
+<tr><td>Nanay</td><td>Masinueundon man. Pero permi eon imaw nasubo.</td><td>He is obedient. But he is always sad now.</td></tr>
+<tr><td>Dr</td><td>Kon eahog imaw, ano ro inyong ginahimo? Ginahampak ninyo imaw?</td><td>When he is naughty, what do you do? Do you spank him?</td></tr>
+<tr><td>Nanay</td><td>Owa. Ginaakig ko lang.</td><td>No. I just scold him.</td></tr>
+<tr><td>Dr</td><td>Makaron, gusto ko anay mag-istorya sa inyong unga nga kami lang. Hueat anay kamo sa gwa.</td><td>Now I would like to talk with your child alone for a while. Please wait outside.</td></tr>
+</table>
+<h3>With Jun alone</h3>
+<table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
+<tr><td>Dr</td><td>Indi ko isugid sa imong nanay ag tatay ro imong ihambae kakon, pero kon may peligro kimo, isugid ko raya agod mabuligan ka.</td><td>What you tell me I will not tell your parents, but if you are in danger I must tell, so you can be helped.</td></tr>
+<tr><td>Jun</td><td>Huo.</td><td>Yes.</td></tr>
+<tr><td>Dr</td><td>May nagabunae ukon nagasunlog kimo sa eskwelahan?</td><td>Is anyone hitting or teasing you at school?</td></tr>
+<tr><td>Jun</td><td>Ginasunlog ako ku akong mga isigkaklasi.</td><td>My classmates tease me.</td></tr>
+<tr><td>Dr</td><td>Nakahuna-huna ka eon nga gusto mo eon mapatay, ukon sakitan ro imong kaugalingon?</td><td>Have you ever thought that you want to die, or hurt yourself?</td></tr>
+<tr><td>Jun</td><td>Owa. Gusto ko lang nga indi mag-eskwela.</td><td>No. I just do not want to go to school.</td></tr>
+<tr><td>Dr</td><td>Owa ka it saea. Buligan ko ikaw.</td><td>It is not your fault. I will help you.</td></tr>
+</table>
+<div class="note">What to notice: the mother gets <i>kamo/ninyo</i> and <i>Nay</i>; the boy gets <i>ka/mo/kimo</i>. <i>Ginaakig</i> (scold) uses <i>akig</i>, which SR gives as RV3 to scold. <i>Buligan ko ikaw</i> (I will help you) is referent focus: the one helped is the topic ◌.</div>`,
+  quiz: [
+    ["Why does the doctor use \"kamo\" with the mother but \"ka\" with Jun?", ["Kamo is plural: the mother came with others", "Respectful form for an adult; everyday form for a child", "Kamo is for women", "Ka is only used in questions"], 1, "Respect is the plural form plus a title; a child gets the everyday form."],
+    ["\"Permi imaw nagapae-at sa eskwelahan\" means:", ["He always goes to school", "He is always absent from school", "He is often late for school", "He never liked school"], 1, "pae-at = be absent (SR); permi = always."],
+    ["\"Owa ka it saea\" means:", ["You are not sick", "It is not your fault", "You did not lie", "You have no friends"], 1, "saea = fault (SR); owa ka it … = you have no …"],
+    ["Before asking about abuse or suicide, the doctor:", ["asks the mother to stay", "explains what stays private and what must be shared", "writes it down silently", "asks the teacher"], 1, "Confidentiality and its limits come before the HEADSS questions."]
+  ]
+},
+{
+  id: "convo-elder", level: "B1", unit: "Conversations", psych: true, title: "A first visit with an older woman and her daughter",
+  summary: "A worked consultation: memory, getting lost, a theft delusion, caregiver strain, then loneliness and suicide asked alone.",
+  body: `
+<p>A first visit put together from the older adults section. Doctor (Dr), Nanay Rosa, 78, and her daughter Lorna. Every line is a draft ◌ built from checked words.</p>
+<h3>Greeting Nanay first</h3>
+<table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
+<tr><td>Dr</td><td>Mayad nga aga, Nay. Hinay-hinay ako maghambae. Hambae lang kon indi ninyo ako mabatian.</td><td>Good morning, Nay. I will speak slowly. Tell me if you cannot hear me.</td></tr>
+<tr><td>Nanay Rosa</td><td>Huo, Dok.</td><td>Yes, Doc.</td></tr>
+<tr><td>Dr</td><td>Pila ro inyong idad, Nay?</td><td>How old are you, Nay?</td></tr>
+<tr><td>Nanay Rosa</td><td>Ay… owa ko eon madumduman.</td><td>Oh dear… I can no longer remember.</td></tr>
+</table>
+<h3>With the daughter</h3>
+<table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
+<tr><td>Dr</td><td>Kan-o nag-umpisa ro anang pagkalipat? Hinay-hinay ukon dayon?</td><td>When did her forgetting start? Slowly, or all at once?</td></tr>
+<tr><td>Lorna</td><td>Hinay-hinay, mga daywa ka dag-on eon.</td><td>Slowly, about two years now.</td></tr>
+<tr><td>Dr</td><td>Nataeang eon imaw sa gwa?</td><td>Has she got lost outside?</td></tr>
+<tr><td>Lorna</td><td>Huo, sambisis. Gin-usoy namon imaw sa tindahan.</td><td>Yes, once. We looked for her at the market.</td></tr>
+<tr><td>Dr</td><td>Nahueog eon imaw sa sueod it isaea ka dag-on?</td><td>Has she fallen within the past year?</td></tr>
+<tr><td>Lorna</td><td>Owa pa.</td><td>Not yet.</td></tr>
+<tr><td>Dr</td><td>Nagahambae imaw nga may nagatakab it anang mga gamit?</td><td>Does she say someone is stealing her things?</td></tr>
+<tr><td>Lorna</td><td>Huo, permi. Ginaakig na kami.</td><td>Yes, always. She scolds us.</td></tr>
+<tr><td>Dr</td><td>Ag kamo, kamusta kamo? May nagabulig kinyo sa pag-atipan kana?</td><td>And you, how are you? Does anyone help you look after her?</td></tr>
+<tr><td>Lorna</td><td>Nagaoy eon ako. Sa abroad ro akong mga igmanghod.</td><td>I am tired. My brothers and sisters are abroad.</td></tr>
+</table>
+<h3>With Nanay alone</h3>
+<table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
+<tr><td>Dr</td><td>Mingaw kamo sa baeay, Nay? May nagabisita pa kinyo?</td><td>Do you feel lonely at home, Nay? Does anyone visit you?</td></tr>
+<tr><td>Nanay Rosa</td><td>Mingaw ako. Ro akong mga apo, sa Manila.</td><td>I am lonely. My grandchildren are in Manila.</td></tr>
+<tr><td>Dr</td><td>Kon amat, ginahuna-huna ninyo nga mas mayad pa kon patay eon kamo?</td><td>Do you sometimes think it would be better if you were dead?</td></tr>
+<tr><td>Nanay Rosa</td><td>Owa, Dok. Gusto ko pa makita ro akong mga apo.</td><td>No, Doc. I still want to see my grandchildren.</td></tr>
+</table>
+<div class="note">What to notice: <i>Owa ko eon madumduman</i> (I can no longer remember) is the object-focus abilitative of <i>dumdum</i> ◌. <i>Sambisis</i> = once (Z). <i>Gin-usoy</i> (looked for) uses <i>usoy</i>: SR marks <i>pangita</i> as Hiligaynon, with Akl: <i>usoy</i>. A caregiver who says <i>Nagaoy eon ako</i> is telling you about her own health.</div>`,
+  quiz: [
+    ["The doctor speaks first to:", ["the daughter, who knows the history", "Nanay Rosa herself", "the hired bantay", "the barangay health worker"], 1, "Always address the older person first and directly."],
+    ["\"Hinay-hinay, mga daywa ka dag-on eon\" suggests:", ["a sudden onset two days ago", "a gradual onset over about two years", "a fall two years ago", "two hospital stays"], 1, "hinay-hinay = slowly; NUMBER ka dag-on eon = N years now (Z p. 165)."],
+    ["\"Nagaoy eon ako\" from the caregiver means:", ["I am angry", "I am tired", "I am sick", "I am leaving"], 1, "nagaoy = tired (Z p. 122); kapoy is Hiligaynon."],
+    ["\"Ro akong mga apo\" are her:", ["children", "grandchildren", "siblings", "neighbours"], 1, "apo = grandchild (Z)."]
   ]
 }
 ];
