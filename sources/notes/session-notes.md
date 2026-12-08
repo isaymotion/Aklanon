@@ -59,7 +59,7 @@ Moved out of HANDOFF.md on 2026-11-19 to keep the handoff short. Newest at the b
 - Grammar page numbers from verify_dict.py are PDF pages (G135): printed Zorc page = G − 17.
 - A Sonnet subagent ported Hablemos numbers.js in ~5 min while Claude wrote content; no file overlap.
 
-## Note, 9 Dec 2026 (version 0.3.2, committed 40c5331; push refused by the classifier pending user approval)
+## Note, 9 Dec 2026 (version 0.3.2, pushed 40c5331 after the user approved)
 - Fresh clone at /home/claude/akl4 + worktree /home/claude/akl4-devtools; baseline clean (43/1216/14/181, bad 0, 10/10 ×4).
 - convo-depression and convo-psychosis built only from existing section lines (small person changes ◌, e.g. ako→imaw). Before writing, every word of the depression/suicide/psychosis lines was checked against the app dictionary headwords (node script: load dict-core/clinical + phrases/answers, print tokens that are not headwords or roots), then the doubtful roots through verify_dict.py and gloss greps. That pass found the unattested words listed in HANDOFF §7 item 2; the lessons avoid them except paeas-anon (glossed in the note) and boses (loan).
 - Traps: lipay heads as abscess in SR, but malipay/kalipay = happy/joy are fine; masunson (often) is attested, madalas/kaysa are not; kulam is in neither source (the dict note had wrongly said Z.); barang ST4 = be bewitched.

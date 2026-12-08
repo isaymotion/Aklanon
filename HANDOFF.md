@@ -68,7 +68,7 @@ Commit with `-c user.name="Isabella Navarro" -c user.email="isaymotion@gmail.com
 | Item | Status |
 |---|---|
 | Engine fork, identity, icon, palette, banner, flags, #/review | done (v0.1.0) |
-| Current version | 0.3.2 (2026-12-09), commit 40c5331 on main. **If the live site still shows 0.3.1, the push did not happen**: the permission classifier refused `git push origin HEAD:main` this session pending the user's approval; re-clone, re-apply from that commit's description, or ask the user to approve the push |
+| Current version | 0.3.2 (2026-12-09), commit 40c5331 on main, pushed |
 | Lessons | 45: 12 originals; 13–21 (0.2.0, notes 1); 22–27 Vocabulary (0.2.2); 28–32 (0.2.2, notes 2); 33–35 vocab-house/-verbs/-describing and 36–39 pronunciation, kalibo-dimensions, sentence-patterns, counting (0.2.4, from `sources/notes/zorc-grammar-notes-3.md`); 40–43 (0.3.1) and 44–45 (0.3.2), rows below. **The grammar has now been read end to end**; only its formal definitions (pp. 34–38, 130–132) and appendix remain, not worth lessons. Further lessons would have to come from the dictionary (e.g. thematic vocabulary) or from new sources |
 | Dictionary | 1,222 in the app (0.3.2 added 6 words as Part 8 of dict-core; 0.3.1 added 9 older-adult words as Part 7 of dict-core; 0.2.7 added 21 child/adolescent words as Part 6 of dict-core; 0.2.5 added 13 collateral words as Part 5): `dict-core.js` 712 (incl. Part 3 = words from Zorc's example sentences, Part 4 = phonology/counting pages) + `dict-clinical.js` 512 (0.2.0 picks in `sources/notes/dict-clinical-picks-0.2.0.txt`, 0.2.2 second pass in `…-0.2.2.txt`; extraction `tools/extract_dict_entries.py`, filter logic described in the 0.2.0/0.2.2 notes below). The two passes have now reviewed every clean on-topic OCR row; a third pass would need the ~1,000 `?`-flagged rows re-read against page images. Still-draft: 0.1.5 changelog list, kigbot, sang-una, ⚑ entries, "spelling normalised" entries |
 | Phrase sections | 14 / 14 planned: opening, hpi, depression, suicide, psychosis, closing, mania, anxiety, trauma, substances, cognition, collateral, children, elderly (181 phrases). All planned sections done |
@@ -100,7 +100,7 @@ Commit with `-c user.name="Isabella Navarro" -c user.email="isaymotion@gmail.com
 - Google Fonts fail in the sandbox; ignore in smoke tests.
 - `worktree add … dev-tools` fails on a shallow clone ("invalid reference"): add the worktree from FETCH_HEAD, then `checkout -B dev-tools` (command in §5).
 - The git proxy refuses pushes until the repo is added to the session with the add_repo tool (access: push); the existing clone can then push as is.
-- 0.3.2: `git push origin HEAD:main` was refused by the auto-mode permission classifier (it publishes the live site) even after add_repo; ask the user to approve the push in plain words before trying.
+- 0.3.2: `git push origin HEAD:main` was refused by the auto-mode permission classifier (it publishes the live site) even after add_repo; it went through once the user said "Push to repo". Ask for approval in plain words before pushing.
 - Pushing from a fresh shallow clone is fine; fetch `origin main` before pushing if the clone is stale (413 otherwise).
 - `data/hospital.js` exists since 0.1.2 (crisis line only, no hospital named), so `check_design.py` no longer fails on it; it still warns on `icon-maskable-512.png` (intentional). Only `check_sw.py` must pass.
 - `check_design.py` expects `icon-maskable-512.png`; this app keeps Usap Tayo's `maskable-512.png` naming on purpose.
