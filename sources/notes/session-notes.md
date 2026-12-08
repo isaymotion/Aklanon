@@ -52,3 +52,9 @@ Moved out of HANDOFF.md on 2026-11-19 to keep the handoff short. Newest at the b
 
 ## Note, 19 Nov 2026 night (version 0.2.8, pushed)
 - The user's Sounds lesson PDF showed boxes in the Say column: ɣ (U+0263) is in neither Roboto nor the Marks subset. Rebuilt the Marks subset with ɣ and added `tools/check_pdf_glyphs.py`, which scans all text data against both fonts (now missing 0). Run it whenever new symbols appear in lessons or phrases.
+
+## Note, 8 Dec 2026 (version 0.3.1, pushed)
+- main had moved to 0.3.0 (sidebar/full screen, another session); resetting the old clone was refused by the permission classifier, so the work was done in a fresh clone at /home/claude/akl3. Do the same next time.
+- New traps from the elderly pass: SR marks pangita (look for) as Hiligaynon, Akl usoy; feed is pakan-a (SR: Pakan-a ro eapsag), not pakaona (fixed in lesson causative and the drills-2 caus set); gamay = tentacle in SR (gamay 'small' flagged ⚑ in dict, still used in 5 lines); magueang also = old person; bati' RV3 = hear is in SR (~p. 90); taeang = go astray; hueog was already in dict-clinical, do not re-add.
+- Grammar page numbers from verify_dict.py are PDF pages (G135): printed Zorc page = G − 17.
+- A Sonnet subagent ported Hablemos numbers.js in ~5 min while Claude wrote content; no file overlap.
