@@ -1,5 +1,6 @@
 /* Immersion sources (0.5.0). Shape as in Hanashimasho immersion/sources.js, plus levels, ccLangs, speaks, lookup, intro.
-   ids are permanent: append only. Links checked 16 Dec 2026 (pages fetched; YouTube videos confirmed through YouTube's oEmbed, which also means they can be embedded).
+   ids are permanent: append only. Links checked 16 Dec 2026 (pages fetched; YouTube videos confirmed through YouTube's oEmbed, which also means they can be embedded). 0.5.1: im-024…029 (children's readers, Wikijunior) confirmed from search results on 16 Dec 2026, not fetched (fetch limit); re-open them on the next pass.
+   0.5.1 adds guide {intro, contrastNote, contrast [[akl, hil, tl, en]], listenNote, listen [{title, lv, note?, words[]}]}: every listen word must be a dictionary headword.
    Outside js/data on purpose (no Aklanon content here is used in drills). */
 window.IMMERSION = {
  "checked": "2026-12",
@@ -59,6 +60,12 @@ window.IMMERSION = {
    "tab": "read",
    "title": "Courses, grammars and dictionaries",
    "note": "The sources this app is built on, and other places to look a word up."
+  },
+  {
+   "id": "r-kids",
+   "tab": "read",
+   "title": "Children's readers in Akeanon",
+   "note": "Short school stories and primers written for Aklan's mother-tongue classes: simple sentences, standard spelling, and the easiest real Aklanon text there is."
   },
   {
    "id": "r-read",
@@ -475,6 +482,108 @@ window.IMMERSION = {
    "cost": "free",
    "en": "Western Visayas news, mostly in English, with occasional Aklan stories.",
    "tip": "Search the site for Aklan or Kalibo to learn the place names and the health stories in the news."
+  },
+  {
+   "id": "im-024",
+   "cc": "",
+   "geo": "PDF",
+   "cost": "free",
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Kuwentong Supling: Filipino and Akeanon (NCCA, 2025)",
+   "url": "https://philippineculturaleducation.com.ph/pcep/wp-content/uploads/2026/06/ks-akeanon-01-home.pdf",
+   "lv": [
+    "Learner",
+    "Learner"
+   ],
+   "speaks": "akl+tl",
+   "en": "Children's stories in Akeanon with Filipino versions, edited for the National Commission for Culture and the Arts.",
+   "tip": "Read the Filipino first, then the Akeanon: the side-by-side text shows you exactly where the two languages differ."
+  },
+  {
+   "id": "im-025",
+   "cc": "",
+   "geo": "DepEd portal; may ask you to register free to download",
+   "cost": "free",
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Akeanon storybook for Kindergarten and Grade 1 (DepEd)",
+   "url": "https://lrmds.deped.gov.ph/detail/2902",
+   "lv": [
+    "Learner",
+    "Learner"
+   ],
+   "speaks": "akl",
+   "en": "A DepEd storybook in Akeanon about everyday situations, written for the youngest readers.",
+   "tip": "Read it aloud; children's books repeat the same patterns, which is exactly what you need."
+  },
+  {
+   "id": "im-026",
+   "cc": "",
+   "geo": "DepEd portal; may ask you to register free to download",
+   "cost": "free",
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Mabasa Eon Kita: teaching reading in Akeanon (DepEd)",
+   "url": "https://lrmds.deped.gov.ph/detail/17605",
+   "lv": [
+    "Learner",
+    "Native"
+   ],
+   "speaks": "akl",
+   "en": "DepEd's Grade 1 teacher's book for reading in Akeanon, with texts and exercises.",
+   "tip": "Skim the reading texts and word lists; skip the teaching notes."
+  },
+  {
+   "id": "im-027",
+   "cc": "",
+   "geo": "DepEd portal; may ask you to register free to download",
+   "cost": "free",
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Eain-eain nga Ueobrahon sa Pagbasa (DepEd)",
+   "url": "https://lrmds.deped.gov.ph/detail/17495",
+   "lv": [
+    "Learner",
+    "Learner"
+   ],
+   "speaks": "akl",
+   "en": "Grade 1 reading exercises in Akeanon from DepEd: short passages with questions.",
+   "tip": "Answer the questions yourself, in Aklanon, before checking the text again."
+  },
+  {
+   "id": "im-028",
+   "cc": "",
+   "geo": "DepEd portal; e-book file",
+   "cost": "free",
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Literacy Primer, Akeanon: lesson 7, the letter M (DepEd)",
+   "url": "https://lrmds.deped.gov.ph/detail/22959",
+   "lv": [
+    "Starter",
+    "Learner"
+   ],
+   "speaks": "akl",
+   "en": "An interactive e-book primer in Akeanon, one letter per lesson, with simple words and sentences.",
+   "tip": "Good for spelling: see how Aklanon writes its sounds, including the e between vowels."
+  },
+  {
+   "id": "im-029",
+   "cc": "",
+   "geo": "",
+   "cost": "free",
+   "g": "r-reference",
+   "kind": "site",
+   "title": "Wikijunior: Aklanon",
+   "url": "https://en.wikibooks.org/wiki/Wikijunior:Languages/Aklanon",
+   "lv": [
+    "Starter",
+    "Starter"
+   ],
+   "speaks": "en",
+   "en": "A short children's-encyclopedia page on Aklanon: where it is spoken, its history and its alphabet.",
+   "tip": "A two-minute read before your first lesson video."
   }
  ],
  "captions": [
@@ -554,5 +663,194 @@ window.IMMERSION = {
    "lv": "Native",
    "text": "Listen to Kalibo radio call-in segments: that is how your patients will speak. Note how often they switch to Filipino, and which Aklanon words survive the switch."
   }
- ]
+ ],
+ "guide": {
+  "intro": "Two tools for listening to real Kalibo speech: a quick way to tell Aklanon from the Hiligaynon and Filipino mixed into it, and word lists to tick off as you hear them.",
+  "contrastNote": "If you hear the words in the first column, it is Aklanon. The Hiligaynon column comes from the app's dictionary notes (the 1969 dictionary marks several of these as Hiligaynon) and common usage; none of it has been checked by a native speaker.",
+  "contrast": [
+   [
+    "ro",
+    "ang",
+    "ang",
+    "the (topic marker)"
+   ],
+   [
+    "it",
+    "sang",
+    "ng",
+    "of; a (object marker)"
+   ],
+   [
+    "imaw",
+    "siya",
+    "siya",
+    "he, she"
+   ],
+   [
+    "sanda",
+    "sila",
+    "sila",
+    "they"
+   ],
+   [
+    "owa",
+    "wala",
+    "wala",
+    "none; did not"
+   ],
+   [
+    "eon",
+    "na",
+    "na",
+    "already; now"
+   ],
+   [
+    "makaron",
+    "subong",
+    "ngayon",
+    "now; today"
+   ],
+   [
+    "kato anay",
+    "sang una",
+    "noon",
+    "before, long ago"
+   ],
+   [
+    "baeay",
+    "balay",
+    "bahay",
+    "house (Aklanon e sound)"
+   ],
+   [
+    "gaoy",
+    "kapoy",
+    "pagod",
+    "tired"
+   ],
+   [
+    "tangis",
+    "hibi",
+    "iyak",
+    "cry"
+   ],
+   [
+    "abo",
+    "madamo",
+    "marami",
+    "many, much"
+   ],
+   [
+    "bahoe",
+    "dako",
+    "malaki",
+    "big"
+   ],
+   [
+    "sangkiri",
+    "diutay",
+    "kaunti",
+    "a little"
+   ],
+   [
+    "usoy",
+    "pangita",
+    "hanap",
+    "look for"
+   ]
+  ],
+  "listenNote": "Tap the circle when you hear a word in real speech. Each word opens its dictionary entry. Start with the first list; the small words come up in every sentence.",
+  "listen": [
+   {
+    "title": "Small words in every sentence",
+    "lv": "Starter",
+    "words": [
+     "huo",
+     "owa",
+     "indi",
+     "ro",
+     "it",
+     "sa",
+     "eon",
+     "gid",
+     "man",
+     "kon",
+     "ag",
+     "pero"
+    ]
+   },
+   {
+    "title": "People and time",
+    "lv": "Starter",
+    "words": [
+     "ako",
+     "kamo",
+     "imaw",
+     "sanda",
+     "tawo",
+     "pamilya",
+     "unga",
+     "makaron",
+     "adlaw",
+     "aga",
+     "udto",
+     "hapon",
+     "gabii"
+    ]
+   },
+   {
+    "title": "On the radio",
+    "lv": "Learner",
+    "note": "News items and call-ins: listen for these on Bombo Radyo Kalibo.",
+    "words": [
+     "balita",
+     "pulis",
+     "bagyo",
+     "kwarta",
+     "obra",
+     "eskwelahan",
+     "simbahan",
+     "ospital",
+     "doktor",
+     "isaea",
+     "daywa",
+     "tatlo"
+    ]
+   },
+   {
+    "title": "What patients say",
+    "lv": "Learner",
+    "note": "The words behind most complaints in the clinic.",
+    "words": [
+     "masakit",
+     "ueo",
+     "tueog",
+     "kaon",
+     "inom",
+     "bueong",
+     "eagnat",
+     "gaoy",
+     "tangis",
+     "kabalaka",
+     "hawag",
+     "matuod"
+    ]
+   },
+   {
+    "title": "Particles that carry the meaning",
+    "lv": "Native",
+    "note": "Small, fast and easy to miss; they change the tone of the whole sentence.",
+    "words": [
+     "kuno",
+     "abi",
+     "ngani",
+     "hay",
+     "anay",
+     "siguro",
+     "man",
+     "gid"
+    ]
+   }
+  ]
+ }
 };

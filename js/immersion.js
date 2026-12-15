@@ -4,6 +4,11 @@
    levels are data-driven (Aklanon has no JLPT), each card says which language is actually spoken (Kalibo media mix Aklanon,
    Hiligaynon and Tagalog), the caption switch shows only when the data offers more than one language, and the star uses
    the accent colour.
+   0.5.1 additions (not in Hanashimashō): a listening log above the tabs (minutes per day in state.immersion.log {YYYY-MM-DD: min},
+   counts toward the streak through App.activity; a source's last opening in state.immersion.opened {id: YYYY-MM-DD}, shown on
+   its card), and an Ear guide tab (?tab=guide) built from IMMERSION.guide: contrast rows [akl, hil, tl, en] ("Is it Aklanon?")
+   and listen-for word lists by level whose words link to the dictionary; ticks in state.immersion.heard {word: YYYY-MM-DD}. */
+/*
    Tabs (?tab=watch | listen | read | captions | mine): watch / listen / read list the sources of the groups on that tab,
    filtered by level (state.settings.immLv; a source shows when its lv range includes the level) and by group (module
    scope); captions shows the device caption guide; mine lists starred sources (state.immersion.fav, saved with App.save, so
@@ -48,7 +53,17 @@
   const checkedText = () => { const m = /^(\d{4})-(\d{2})$/.exec(String(D().checked || '')); return m && +m[2] >= 1 && +m[2] <= 12 ? MONTHS[+m[2] - 1] + ' ' + m[1] : String(D().checked || ''); };
 
   /* ---------- Saved state ---------- */
-  const store = () => { const s = S(); if (!s.immersion || typeof s.immersion !== 'object') s.immersion = {}; if (!Array.isArray(s.immersion.fav)) s.immersion.fav = []; return s.immersion; };
+  const store = () => {
+    const s = S(); if (!s.immersion || typeof s.immersion !== 'object') s.immersion = {};
+    const m = s.immersion; if (!Array.isArray(m.fav)) m.fav = [];
+    ['log', 'opened', 'heard'].forEach((k) => { if (!m[k] || typeof m[k] !== 'object' || Array.isArray(m[k])) m[k] = {}; });
+    return m;
+  };
+  const dayKey = (d) => { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  const shortDate = (k) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(k || ''); return m ? (+m[3]) + ' ' + MONTHS[+m[2] - 1].slice(0, 3) : ''; };
+  const week = () => Array.from({ length: 7 }, (_, i) => { const d = new Date(Date.now() - (6 - i) * 864e5); return [dayKey(d), +(store().log[dayKey(d)] || 0), 'SMTWTFS'[d.getDay()]]; });
+  const guide = () => (D().guide && typeof D().guide === 'object' ? D().guide : {});
+  const dictHit = (w) => { const h = App.searchDict(w).find((r) => r.e && String(r.e.tl).toLowerCase() === String(w).toLowerCase()); return h ? h.e : null; };
   const favIds = () => { const ids = new Set(sources().map((x) => x.id)); return store().fav.filter((id) => ids.has(id)); };
   const isFav = (id) => store().fav.includes(id);
   const ccPref = () => (ccList().some((c) => c[0] === S().settings.immCc) ? S().settings.immCc : ccList()[0][0]);
@@ -58,6 +73,7 @@
   /* ---------- Module scope: kept across tab changes (the page is redrawn on every hash change) ---------- */
   let lookTerm = '', lookOpen = true, lookTimer = 0, cur = null;
   const grpSel = {};
+  const lfOpen = new Set([0]);   // which Ear guide word lists are open
 
   /* ---------- Player ---------- */
   const ytUrl = (x) => {
@@ -98,8 +114,9 @@
       (pills ? '<div class="imm-pills">' + pills + '</div>' : '') +
       (x.en ? '<p class="imm-en">' + esc(x.en) + '</p>' : '') +
       (x.tip ? '<p class="small imm-tip"><b>Tip:</b> ' + esc(x.tip) + '</p>' : '') +
+      (store().opened[x.id] ? '<p class="small muted imm-seen">Last opened ' + esc(shortDate(store().opened[x.id])) + '</p>' : '') +
       '<div class="row imm-acts">' + (showPlay && canPlay(x) ? '<button type="button" class="btn primary" data-play="' + esc(x.id) + '" aria-expanded="false">' + (icons.play || icons.sound) + ' Play here</button>' : '') +
-      ext(x.url, 'btn', x.kind === 'youtube' ? 'Open on YouTube' : x.kind === 'facebook' ? 'Open on Facebook' : 'Open') + '</div><div class="imm-slot"></div></article>';
+      ext(x.url, 'btn" data-open="' + esc(x.id), x.kind === 'youtube' ? 'Open on YouTube' : x.kind === 'facebook' ? 'Open on Facebook' : 'Open') + '</div><div class="imm-slot"></div></article>';
   }
 
   /* ---------- Page ---------- */
@@ -109,13 +126,15 @@
     App.onLeave = closePlayer;
     const capList = captions();
     level();
-    const tab = ['watch', 'listen', 'read', 'captions', 'mine'].includes(q.tab) ? q.tab : 'watch';
+    const tab = ['watch', 'listen', 'read', 'guide', 'captions', 'mine'].includes(q.tab) ? q.tab : 'watch';
     cur = { el, tab };
     const email = (window.APP_META || {}).email;
     el.innerHTML = crumb([['Practice', '#/practice'], ['Immersion']]) + '<div id="imm-root"><h1>Immersion</h1>' +
       '<p class="muted">Real ' + esc(LN) + ' from Kalibo radio, video and reading, sorted by level. Star the ones you use and they collect under Mine.</p>' +
       (D().intro ? '<div class="notice info imm-intro">' + esc(D().intro) + '</div>' : '') +
       '<p class="small muted imm-net">These links open other sites and need internet. “Play here” loads the video from YouTube, which then follows YouTube’s own privacy rules.</p>' +
+      '<section class="card imm-log" aria-labelledby="immlogh"><div class="imm-logtop"><div><h2 id="immlogh" class="imm-t">Listening log</h2><p class="small muted" id="immlogsum" style="margin:2px 0 0"></p></div><div class="imm-bars" id="immbars" aria-hidden="true"></div></div>' +
+      '<div class="row imm-logbtns"><span class="small muted">Add time:</span>' + [5, 10, 15, 30].map((m) => '<button type="button" class="btn sm" data-addmin="' + m + '">+' + m + ' min</button>').join('') + '<button type="button" class="btn sm ghost" data-undo hidden>Undo</button></div></section>' +
       '<details class="card imm-look"' + (lookOpen ? ' open' : '') + '><summary><b>Look up a word you hear</b></summary>' +
       '<p class="small muted" style="margin:8px 0">Heard a word? Type it as it sounds.</p>' +
       '<label class="sr-only" for="immq">Look up a word</label><input id="immq" class="input" type="search" placeholder="Type ' + esc(LN) + ', Tagalog or English" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(lookTerm) + '">' +
@@ -132,7 +151,7 @@
     const paintTabs = () => {
       const n = favIds().length, all = sources();
       const list = LIST_TABS.map(([k, t]) => [k, t + ' (' + all.filter((x) => tabOf(x) === k).length + ')'])
-        .concat(capList.length || tab === 'captions' ? [['captions', 'Captions']] : [], n || tab === 'mine' ? [['mine', 'Mine (' + n + ')']] : []);
+        .concat(guide().contrast || guide().listen ? [['guide', 'Ear guide']] : [], capList.length || tab === 'captions' ? [['captions', 'Captions']] : [], n || tab === 'mine' ? [['mine', 'Mine (' + n + ')']] : []);
       root.querySelector('.imm-tabs').innerHTML = list.map(([k, t]) => '<a role="button" href="#/immersion?tab=' + k + '" class="' + (tab === k ? 'on' : '') + '"' + (tab === k ? ' aria-current="page"' : '') + '>' + esc(t) + '</a>').join('');
     };
 
@@ -155,6 +174,25 @@
     root.querySelector('.imm-look').addEventListener('toggle', (ev) => { lookOpen = ev.target.open; });
     paintLook();
 
+    /* Listening log */
+    let lastAdd = 0;
+    const paintLog = () => {
+      const w = week(), tot = w.reduce((a, d) => a + d[1], 0), today = w[6][1], max = Math.max(30, ...w.map((d) => d[1]));
+      let run = 0; for (let i = 6; i >= 0; i--) { if (w[i][1] > 0) run++; else if (i < 6) break; }
+      root.querySelector('#immlogsum').textContent = 'Today ' + today + ' min · this week ' + tot + ' min' + (run > 1 ? ' · ' + run + ' days in a row' : '');
+      root.querySelector('#immbars').innerHTML = w.map((d) => '<span title="' + esc(d[0] + ': ' + d[1] + ' min') + '"><i style="height:' + Math.max(d[1] ? 8 : 2, Math.round(d[1] / max * 100)) + '%"></i><b>' + d[2] + '</b></span>').join('');
+      root.querySelector('[data-undo]').hidden = !lastAdd;
+    };
+    root.querySelectorAll('[data-addmin]').forEach((b) => (b.onclick = () => {
+      if (!mine()) return;
+      const m = +b.dataset.addmin, k = dayKey(), lg = store().log;
+      lg[k] = Math.min(600, (+lg[k] || 0) + m); lastAdd = m;
+      const keys = Object.keys(lg).sort(); keys.slice(0, Math.max(0, keys.length - 120)).forEach((x) => delete lg[x]);   // keep about four months
+      App.activity(Math.min(10, m)); App.save(); paintLog(); App.toast('Logged ' + m + ' minutes of listening.');
+    }));
+    root.querySelector('[data-undo]').onclick = () => { if (!mine() || !lastAdd) return; const lg = store().log, k = dayKey(); lg[k] = Math.max(0, (+lg[k] || 0) - lastAdd); if (!lg[k]) delete lg[k]; lastAdd = 0; App.save(); paintLog(); };
+    paintLog();
+
     /* Body */
     const body = root.querySelector('#immbody');
     const bindCards = (box) => {
@@ -169,8 +207,10 @@
         b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.title = on ? 'Starred' : 'Star'; b.innerHTML = on ? icons.starOn : icons.star;
         paintTabs();
       }));
+      box.querySelectorAll('[data-open]').forEach((a) => a.addEventListener('click', () => { store().opened[a.dataset.open] = dayKey(); App.save(); }));
       box.querySelectorAll('[data-play]').forEach((b) => (b.onclick = () => {
         if (!mine()) return;
+        store().opened[b.dataset.play] = dayKey(); App.save();
         const x = sources().find((y) => y.id === b.dataset.play), c = b.closest('.imm-src');
         if (x && c) openPlayer(c, x, b);
       }));
@@ -190,6 +230,31 @@
       if (!mine()) return;
       closePlayer();
       const on = online();
+      if (tab === 'guide') {
+        const gd = guide(), heard = store().heard;
+        const con = Array.isArray(gd.contrast) ? gd.contrast.filter((r) => Array.isArray(r) && r[0]) : [];
+        const lists = Array.isArray(gd.listen) ? gd.listen.filter((l) => l && l.title && Array.isArray(l.words)) : [];
+        body.innerHTML = (gd.intro ? '<p>' + esc(gd.intro) + '</p>' : '') +
+          (con.length ? '<h2>Is it Aklanon?</h2>' + (gd.contrastNote ? '<p class="muted">' + esc(gd.contrastNote) + '</p>' : '') +
+            '<div class="tablewrap"><table class="imm-con"><thead><tr><th>Aklanon</th><th>Hiligaynon</th><th>Tagalog</th><th>English</th></tr></thead><tbody>' +
+            con.map((r) => { const e = dictHit(r[0]); return '<tr><td class="tl"><b>' + (e ? '<a href="#/dict/' + esc(e.id) + '">' + esc(r[0]) + '</a>' : esc(r[0])) + '</b></td><td>' + esc(r[1] || '') + '</td><td>' + esc(r[2] || '') + '</td><td>' + esc(r[3] || '') + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') +
+          (lists.length ? '<h2>Listen for these words</h2>' + (gd.listenNote ? '<p class="muted">' + esc(gd.listenNote) + '</p>' : '') +
+            lists.map((l, li) => { const n = l.words.filter((w) => heard[w]).length;
+              return '<details class="card imm-lf" data-lf="' + li + '"' + (lfOpen.has(li) ? ' open' : '') + '><summary><b>' + esc(l.title) + '</b> <span class="pill' + (n === l.words.length ? ' good' : '') + '">' + n + ' / ' + l.words.length + '</span></summary>' + (l.note ? '<p class="small muted">' + esc(l.note) + '</p>' : '') +
+                '<ul class="imm-words">' + l.words.map((w) => { const e = dictHit(w), on = !!heard[w];
+                  return '<li><button type="button" class="imm-heard' + (on ? ' on' : '') + '" data-heard="' + esc(w) + '" aria-pressed="' + on + '" aria-label="' + esc((on ? 'Heard: ' : 'Mark as heard: ') + w) + '">' + (on ? '✓' : '') + '</button>' +
+                    '<span class="tl imm-w">' + (e ? '<a href="#/dict/' + esc(e.id) + '">' + esc(w) + '</a>' : esc(w)) + '</span><span class="imm-gl">' + esc(e ? e.en : '') + '</span></li>'; }).join('') + '</ul></details>'; }).join('') : '') +
+          (Object.keys(heard).length ? '<p class="small muted">Ticks are saved on this device and in backups. <button type="button" class="btn sm ghost" data-clearheard>Clear ticks</button></p>' : '');
+        body.querySelectorAll('[data-heard]').forEach((b) => (b.onclick = () => {
+          if (!mine()) return; const w = b.dataset.heard, h = store().heard;
+          if (h[w]) delete h[w]; else { h[w] = dayKey(); App.activity(1); }
+          App.save(); paintBody();
+        }));
+        body.querySelectorAll('[data-lf]').forEach((d) => d.addEventListener('toggle', () => { const i = +d.dataset.lf; if (d.open) lfOpen.add(i); else lfOpen.delete(i); }));
+        const cl = body.querySelector('[data-clearheard]');
+        if (cl) cl.onclick = () => { if (!mine()) return; store().heard = {}; App.save(); paintBody(); };
+        return;
+      }
       if (tab === 'captions') {
         body.innerHTML = '<p>These steps get the most out of what exists.</p>' + (D().summary ? '<div class="notice info">' + esc(D().summary) + '</div>' : '') +
           (capList.length ? '<div class="stack">' + capList.map((c) => '<article class="card imm-capcard">' + (c.device ? '<span class="eyebrow">' + esc(c.device) + '</span>' : '') + '<h3 class="imm-t">' + esc(c.title) + '</h3>' +

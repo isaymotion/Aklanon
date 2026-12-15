@@ -3,6 +3,14 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.5.1', date: '2026-12-16', title: 'Immersion: listening log, ear guide and children\'s readers',
+    items: [
+      { type: 'feature', text: 'Listening log at the top of the Immersion page: add 5, 10, 15 or 30 minutes after you listen, see today, this week and a seven-day bar chart. Logged time counts toward your streak. Each source card now shows when you last opened it.' },
+      { type: 'feature', text: 'Ear guide (Immersion → Ear guide): "Is it Aklanon?", a table of 15 tell-tale words beside their Hiligaynon and Tagalog forms (ro / ang / ang, owa / wala / wala, baeay / balay / bahay …) so you can tell which language a Kalibo speaker has switched into; and five "Listen for these words" lists, from the small words in every sentence to the particles that carry the tone, to tick off as you hear them. Every word opens its dictionary entry; ticks are in the backup.' },
+      { type: 'content', text: 'Six new reading sources: children\'s stories in Akeanon and Filipino from the National Commission for Culture and the Arts, four DepEd mother-tongue readers and primers in Akeanon, and Wikijunior on Aklanon (29 sources in all).' }
+    ]
+  },
+  {
     version: '0.5.0', date: '2026-12-16', title: 'Immersion: Kalibo radio, YouTube and reading, with a look-up box',
     items: [
       { type: 'feature', text: 'Immersion (Practice → Immersion, also in the menu): real Aklanon to watch, hear and read, sorted by level (Starter, Learner, Native). Watch: seven short word and phrase lessons on YouTube (some compare Aklanon with Tagalog) and a full-length film dubbed in Aklanon. Listen: Bombo Radyo Kalibo (web stream), Energy FM Kalibo and Radyo Todo Aklan, and downloadable Aklanon recordings. Read: the 1969 dictionary and 1968 grammar this app is built on, the Peace Corps course page, Glosbe, Omniglot, a native speaker\'s phrase blog, the 2023 Aklanon Bible, an Aklanon literature archive and Panay News. Each card says which language you will actually hear, because Kalibo media mix Aklanon with Filipino and English.' },
