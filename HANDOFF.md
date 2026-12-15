@@ -40,6 +40,7 @@ Plain HTML/CSS/JS, no build. Layout: `index.html`, `css/style.css`, `sw.js`, `ma
    - A headword line ending in `[Hil]`/`[Tag]` with `[Akl: X]` means the word is Hiligaynon/Tagalog; use X.
    - If MISS, search the English gloss instead (`grep -i "(n) .*sweat"`) — the Aklanon word is often different from the Hiligaynon one.
    - Cite `SR ~p. <PDF page − 4>` in the note.
+   - Ad-hoc: `python3 -I tools/ocr_lookup.py w 4 <word…>` (noise-tolerant headword search), `… re 6 '<regex on English gloss>'`, `… page D<line>` (OCR line → SR ~p. / Z p.). A MISS is not proof; always try the gloss.
 4. Update README "What's inside" counts, add changelog entry, bump version in `app-meta.js`, `changelog.js`, `sw.js`.
 5. `node --check` every changed file; run smoke test; commit on main; push. Update this HANDOFF status table and the project plan doc.
 

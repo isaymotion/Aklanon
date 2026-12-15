@@ -11,3 +11,4 @@
 - `new_drills.py [fixture]` exercises transform, pairs, context, unit review and gap sets; with an argument it injects `fixture.js` (fake data) first.
 
 - `tools/unlisted_words.js <app clone> [section ids…]` (0.3.2): prints the tokens in those sections' Aklanon phrase and reply lines that are not dictionary headwords or roots; feed doubtful roots to verify_dict.py.
+- `tools/ocr_lookup.py` (0.4.1): `w N word…` noise-tolerant headword search in both OCR files, `re N regex…` (e.g. on English glosses), `page D<line>|G<line>` → PDF page and SR ~p. / Z p. Run with `python3 -I` from the dev-tools root.
