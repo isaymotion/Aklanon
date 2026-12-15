@@ -52,6 +52,7 @@
     [/^\/vocab$/, V.vocab, 'vocab'],
     [/^\/vocab\/(?<mode>[\w-]+)$/, V.vocabMode, 'vocab'],
     [/^\/numbers$/, V.numbers, 'numbers'],
+    [/^\/immersion$/, (el, p, q) => V.immersion(el, p, q), 'immersion'],
     [/^\/psych$/, V.psych, 'psych'],
     [/^\/psych\/s\/(?<id>[\w-]+)$/, V.psychSection, 'psych'],
     [/^\/psych\/listen$/, V.psychListen, 'psych'],
@@ -63,7 +64,7 @@
     [/^\/new$/, V.whatsnew, 'new'],
     [/^\/about$/, V.about, 'about']
   ];
-  const TITLES = { home: '', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', numbers: 'Numbers, dates and time', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
+  const TITLES = { home: '', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', numbers: 'Numbers, dates and time', immersion: 'Immersion', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
 
   /* ---------- Navigation: one grouped list for the desktop rail, the phone drawer (More) and the #/more page ----------
      [key, href, label, icon]. Group labels are shell strings (data/strings.js); item labels are the app's own. */
@@ -71,7 +72,7 @@
   const NAV = [
     ['', [['home', '#/', 'Home', icons.home], ['practice', '#/practice', 'Practice', icons.target]]],
     ['nav.learn', [['lessons', '#/lessons', 'Lessons', icons.lesson], ['dict', '#/dict', 'Dictionary', icons.book]]],
-    ['nav.drill', [['flash', '#/flash', 'Flashcards', icons.cards], ['drills', '#/drills', 'Grammar drills', icons.spark], ['vocab', '#/vocab', 'Vocabulary practice', icons.book]]],
+    ['nav.drill', [['flash', '#/flash', 'Flashcards', icons.cards], ['drills', '#/drills', 'Grammar drills', icons.spark], ['vocab', '#/vocab', 'Vocabulary practice', icons.book], ['immersion', '#/immersion', 'Immersion', icons.sound]]],
     ['nav.interview', [['psych', '#/psych', 'Psychiatry ' + LANG.name, icons.brain]].concat(PSY_PRACTICE)],
     ['nav.app', [['progress', '#/progress', 'Progress', icons.chart], ['review', '#/review', 'For review', icons.flag], ['settings', '#/settings', 'Settings', icons.gear], ['new', '#/new', "What's New", icons.spark], ['about', '#/about', 'About', icons.info]]]
   ];
@@ -161,7 +162,7 @@
     lessons: 'Grammar and culture, contrasted with ' + ((LANG.bridgeLang && LANG.bridgeLang.name) || 'what you know'),
     practice: 'Every drill on one page', psych: (window.PSYCH_SECTIONS || []).length + ' interview section(s), point board and listening drill',
     'p-point': 'The patient taps a reply; you read the English', 'p-listen': 'Hear a reply, choose the meaning', 'p-ho': 'Print a phrase sheet: sections, register, English',
-    drills: 'Markers, negators, pronouns, question words, small words, aspect, word order, mistakes, typing', vocab: 'Matching, typing, listening, odd one out',
+    drills: 'Markers, negators, pronouns, question words, small words, aspect, word order, mistakes, typing', vocab: 'Matching, typing, listening, odd one out', immersion: 'Kalibo radio, YouTube and reading by level, with a look-up box',
     review: 'Flagged lines for the native-speaker reviewer', progress: 'Streak, stats, backup', settings: 'Register, voice, theme', new: 'What changed in each version', about: 'Credits and disclaimers'
   };
   V.practice = (el) => {
@@ -176,6 +177,7 @@
       T('#/drills/handout', 'Print', 'Drills handout', 'A worksheet from the drills, with an answer key.') + '</div>' +
       '<h2 style="margin-top:18px">Vocabulary</h2><div class="grid">' + (App.vocabTiles ? App.vocabTiles() : '') +
       ((window.AKL_NUMBERS || {}).groups ? T('#/numbers', 'Read · Reverse · Listen', 'Numbers, dates and time', 'Ages, doses, dates and clock times, with a clinic quiz.') : '') + '</div>' +
+      (window.IMMERSION ? '<h2 style="margin-top:18px">Immersion</h2><div class="grid">' + T('#/immersion', 'Watch · listen · read', 'Immersion', 'Real ' + esc(LANG.name) + ' from Kalibo radio, YouTube and reading, by level, with a look-up box.') + '</div>' : '') +
       '<h2 style="margin-top:18px">Clinical</h2><div class="grid">' +
       T('#/psych/listen', 'Listen', 'Listening drill', 'Hear a reply, choose the meaning.') +
       T('#/psych/point', 'Bedside', 'Point board', 'Rehearse the replies a patient can tap.') +
@@ -193,7 +195,7 @@
   };
   routes.push([/^\/more$/, V.more, 'more']);
   routes.push([/^\/practice$/, V.practice, 'practice']);
-  const MORE_KEYS = ['dict', 'drills', 'vocab', 'numbers', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
+  const MORE_KEYS = ['dict', 'drills', 'vocab', 'numbers', 'immersion', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
 
   /* ---------- Header height -> --top (the search drops to a second row on phones) ---------- */
   function setTopVar() { const h = $('.topbar'); if (h) root.style.setProperty('--top', h.offsetHeight + 'px'); }

@@ -3,6 +3,15 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.5.0', date: '2026-12-16', title: 'Immersion: Kalibo radio, YouTube and reading, with a look-up box',
+    items: [
+      { type: 'feature', text: 'Immersion (Practice → Immersion, also in the menu): real Aklanon to watch, hear and read, sorted by level (Starter, Learner, Native). Watch: seven short word and phrase lessons on YouTube (some compare Aklanon with Tagalog) and a full-length film dubbed in Aklanon. Listen: Bombo Radyo Kalibo (web stream), Energy FM Kalibo and Radyo Todo Aklan, and downloadable Aklanon recordings. Read: the 1969 dictionary and 1968 grammar this app is built on, the Peace Corps course page, Glosbe, Omniglot, a native speaker\'s phrase blog, the 2023 Aklanon Bible, an Aklanon literature archive and Panay News. Each card says which language you will actually hear, because Kalibo media mix Aklanon with Filipino and English.' },
+      { type: 'feature', text: 'YouTube videos can play inside the app (Play here); the player is created only when you tap it and closes when you leave the page. Star the sources you use and they collect under Mine; stars are in the backup.' },
+      { type: 'feature', text: 'Look up a word you hear: a box at the top of the page searches this app\'s dictionary and, when the word is not there, offers Glosbe (marked unchecked). A Captions tab explains honestly that no caption or translation tool handles Aklanon yet (Google Translate has Hiligaynon, not Aklanon), and how to slow a video down instead.' },
+      { type: 'content', text: 'Ported from Hanashimashō. Every link was opened on 16 December 2026. These sites are not controlled by this app; tell us if one stops working.' }
+    ]
+  },
+  {
     version: '0.4.2', date: '2026-12-16', title: 'The eight later interview sections checked against the sources',
     items: [
       { type: 'correction', text: 'Words in the mania, anxiety, trauma and substance sections that are not in the Aklanon dictionary (Salas Reyes et al. 1969) were replaced with the attested forms: recently = karonday (not kang mga nagligad nga adlaw); before = kato anay (not sadto); more … than = mas … sa (not kaysa, Zorc p. 178); for example = pananglitan (not halimbawa, which the dictionary marks as Tagalog); special power = pinasahi nga gahom (not espesyal nga gahum); worried = nagahawag (not nagakabalaka); how many times = pilambisis, a few times = pila ka bisis, just once = sambisis lang (not beses); other people = iba nga tawo (not ibang tawo). The phrase order is unchanged, so flashcards keep their progress.' },
