@@ -573,3 +573,8 @@ html.focus-mode main { padding-top: calc(22px + env(safe-area-inset-top, 0px)); 
 .cz-tabs a { display: inline-flex; align-items: center; min-height: 40px; border: 1px solid var(--rule); border-radius: 20px; background: var(--surface); padding: 0 16px; color: var(--ink); text-decoration: none; font: 600 .92rem/1.15 var(--sans); }
 .cz-tabs a:hover { border-color: var(--ink-3); }
 .cz-tabs a.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* Colour themes (js/skins.js) */
+.tspanel { max-height: calc(100vh - var(--top, 64px) - 24px); overflow-y: auto; }
+.tspanel .text-size-panel__title { display: block; margin: 0 0 8px; font: 800 .76rem/1 var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.skin-pick .text-size-panel__title { margin-top: 0; }

@@ -3,6 +3,12 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.4.0', date: '2026-12-15', title: 'Colour themes',
+    items: [
+      { type: 'feature', text: 'Colour themes: tap Aa to pick one of 12 colours for the app — App colour, Pocket LCD, 8-bit Red, Indigo, Pastel, Sepia, High contrast, OLED black, Ube, Mango, Jeepney and Manila Bay sunset. Each works in light and dark mode (Pocket LCD is light only, OLED black is dark only). Your choice is saved on this device and in backups.' }
+    ]
+  },
+  {
     version: '0.3.2', date: '2026-12-09', title: 'Two more worked consultations: depression and psychosis',
     items: [
       { type: 'content', text: 'Two new Conversations lessons (45 in all), also listed under Psychiatry: a first visit with a woman who is always sad (sleep, appetite, interest, guilt, then the suicide questions, a plan and a follow-up date), and a first visit with a young man who hears voices (his mother\'s history, then voices, commands, persecution, bewitchment and how sure he is, asked alone). Every line comes from the existing sections and is marked as a draft.' },
