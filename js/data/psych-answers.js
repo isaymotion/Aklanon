@@ -14,17 +14,17 @@ window.PSYCH_ANSWERS = {
       ['Kon amat.', 'Sometimes.'],
       ['Indi ko maman-an.', 'I don\'t know.'],
       ['Indi ko gusto magsabat.', 'I don\'t want to answer.', 'Refusal; note the topic and revisit gently later.'],
-      ['Sadto huo, makaron owa eon.', 'It used to be, but not anymore.'],
+      ['Kato anay huo, makaron owa eon.', 'It used to be, but not anymore.'],
       ['Indi ako sigurado.', 'I\'m not sure.']
     ] },
     { id: 'freq', title: 'How often', items: [
       ['Adlaw-adlaw.', 'Every day.'],
       ['Haeos adlaw-adlaw.', 'Almost every day.'],
-      ['Pila ka beses sa isaea ka semana.', 'A few times a week.'],
-      ['Isaea ka beses lang sa isaea ka semana.', 'Only once a week.'],
+      ['Pila ka bisis sa isaea ka semana.', 'A few times a week.'],
+      ['Sambisis lang sa isaea ka semana.', 'Only once a week.'],
       ['Kon amat lang.', 'Only once in a while.'],
       ['Paeangta lang.', 'Rarely.'],
-      ['Pila ka beses sa isaea ka adlaw.', 'Several times a day.'],
+      ['Pila ka bisis sa isaea ka adlaw.', 'Several times a day.'],
       ['Owa pa gid matabo.', 'It has never happened.']
     ] },
     { id: 'when', title: 'Since when', items: [
@@ -51,7 +51,7 @@ window.PSYCH_ANSWERS = {
       ['Nahadlok ako.', 'I\'m afraid.'],
       ['Naakig ako.', 'I\'m angry.'],
       ['Gaoy gid ako.', 'I\'m very tired.'],
-      ['Nagakabalaka ako.', 'I\'m worried.'],
+      ['Nagahawag ako.', 'I\'m worried.'],
       ['Nahuhuya ako.', 'I\'m ashamed.', 'Huya (hiya); attenuate shame before probing.'],
       ['Owa ako it pamatyag.', 'I feel nothing.', 'Possible anhedonia or numbing.'],
       ['Mingaw ako.', 'I feel lonely. / I miss someone.']
@@ -134,10 +134,10 @@ window.PSYCH_ANSWERS = {
       ['Kuno sobra ako it hambae.', 'They say I talk too much.', 'Talkativeness reported by others.'],
       ['Nag-gasto ako it abo nga kwarta.', 'I spent a lot of money.', 'Indiscretion; ask amount and source.'],
       ['Ginbaligya ko ro amon motor.', 'I sold our motorcycle.', 'Indiscretion with family consequences; confirm with family.'],
-      ['May misyon ako halin sa Diyos.', 'I have a mission from God.', 'Grandiosity; test conviction, consider psychosis.'],
+      ['May misyon ako halin sa Makaako.', 'I have a mission from God.', 'Grandiosity; test conviction, consider psychosis.'],
       ['Madali ako maakig makaron.', 'I get angry easily now.', 'Irritability; ask about aggression and safety.'],
       ['Bukon ako it buang. Ro pamilya ko ro may problema.', 'I\'m not crazy. My family is the one with the problem.', 'Poor insight; keep rapport, avoid arguing.'],
-      ['Sadto natabo eon raya, pero nag-ayad man.', 'This happened before, but it got better too.', 'Prior episode; ask about treatment and depression between episodes.']
+      ['Natabo eon raya kato anay, pero nag-ayad man.', 'This happened before, but it got better too.', 'Prior episode; ask about treatment and depression between episodes.']
     ],
     anxiety: [
       ['Permi ako ginakueba-an, bisan owa it rason.', 'I\'m always nervous, even without a reason.', 'Free-floating anxiety; screen GAD and panic.'],

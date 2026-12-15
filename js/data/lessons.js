@@ -337,7 +337,7 @@ window.LESSONS = [
 <tr><td>bukas</td><td><b>sa aga</b> / <b>buwas</b> ◌</td><td>tomorrow</td></tr>
 <tr><td>umaga / tanghali / hapon / gabi</td><td><b>aga / udto / hapon / gabii</b></td><td>morning / noon / afternoon / night</td></tr>
 <tr><td>araw / linggo / buwan / taon</td><td><b>adlaw / semana (domingo) / buean / dag-on</b></td><td>day / week / month / year (p. 165: <i>dag-on</i>)</td></tr>
-<tr><td>noon, dati</td><td><b>kato</b>, <b>sadto</b> ◌</td><td>back then, before</td></tr>
+<tr><td>noon, dati</td><td><b>kato</b>, <b>kato anay</b></td><td>back then, before</td></tr>
 <tr><td>noong Lunes</td><td><b>ku Lunes</b></td><td>last Monday (p. 166)</td></tr></table>
 <h3>How long ago, since when, how often</h3>
 <table><tr><th>Tagalog</th><th>Aklanon</th><th>English</th></tr>
@@ -353,7 +353,7 @@ window.LESSONS = [
 <tr><td>bihira</td><td><b>paeangta</b> (SR ~p. 289)</td><td>rarely</td></tr>
 <tr><td>hindi kailanman</td><td><b>owa gid</b></td><td>never (did) ◌</td></tr></table>
 <p>Zorc has no frequency section; the frequency words above are the author's and are a priority for native-speaker review. The duration formula <b>NUMBER ka UNIT eon</b> = "for N units now / N units ago" is attested (pp. 165–166) and covers most of the HPI.</p>
-<div class="note">HPI template: <i>Kan-o nag-umpisa?</i> (When did it start?) → <i>Daywang semana eon.</i> (Two weeks now.) <i>Pila ka beses sa isaea ka semana?</i> (How many times a week?) ◌</div>`,
+<div class="note">HPI template: <i>Kan-o nag-umpisa?</i> (When did it start?) → <i>Daywang semana eon.</i> (Two weeks now.) <i>Pilambisis sa isaea ka semana?</i> (How many times a week?) ◌</div>`,
   quiz: [
     ['Aklanon for four:', ['apat', 'ap-at', 'upat', 'kwatro only'], 1, 'ap-at, with the glottal stop written as a hyphen.'],
     ['"Five months now / five months ago" (Zorc p. 165):', ['lima buean na', 'limang ka buean eon', 'lima nga buean pa', 'sa lima ka buean'], 1, 'NUMBER ka UNIT eon.'],
@@ -380,7 +380,7 @@ window.LESSONS = [
 <tr><td>a doctor</td><td><b>Dok</b>, <b>Doktor / Doktora</b></td><td>Dok</td></tr></table>
 <p>Use the title at the end of the sentence the way you would place <i>po</i>: <i>Lingkod anay kamo, Nay.</i> <i>Saeamat gid, Tay.</i></p>
 <h3>3. anay</h3>
-<p><b>anay</b> (= <i>muna</i>, Zorc pp. 68, 200) softens commands into requests: <i>Hueat anay.</i> Please wait. ◌ <i>Lingkod anay kamo.</i> Please sit down. (Zorc p. 68) <i>Istorya anay kita.</i> Let's talk first. ◌ Also <b>palihog</b> / <b>paki-</b> for "please" in requests (<i>Palihog sueat riya</i>, please write here ◌; Zorc's dictionary lists the <i>paki-</i> prefix).</p>
+<p><b>anay</b> (= <i>muna</i>, Zorc pp. 68, 200) softens commands into requests: <i>Hueat anay.</i> Please wait. ◌ <i>Lingkod anay kamo.</i> Please sit down. (Zorc p. 68) <i>Istorya anay kita.</i> Let's talk first. ◌ For a polite "please" Aklanon also has <b>kon sarang</b> or <b>kon pwede</b> (if possible): <i>Sueat riya kon sarang.</i> Please write here. ◌ The dictionary marks <b>palihog</b> as Hiligaynon (SR ~p. 292, 337).</p>
 <h3>4. Formulae</h3>
 <table><tr><th>Tagalog</th><th>Aklanon</th><th>Note</th></tr>
 <tr><td>Magandang umaga po.</td><td><b>Mayad nga aga.</b> / <b>Mayad-ayad nga aga.</b></td><td>Zorc p. 205 attests <i>Mayad nga hapon</i>; the reduplicated <i>mayad-ayad</i> is the warm, typical Aklanon greeting. ◌</td></tr>
@@ -912,7 +912,7 @@ window.LESSONS = [
 <tr><td>hin-aga, buwas</td><td>tomorrow</td><td>bukas</td></tr>
 <tr><td>hin-isa</td><td>day after tomorrow</td><td>samakalawa</td></tr>
 <tr><td>hinduna</td><td>later today</td><td>mamaya</td></tr>
-<tr><td>sadto, sang-una</td><td>before, in the past</td><td>noon, dati</td></tr>
+<tr><td>kato</td><td>before, then (SR ~p. 131; sadto is not in SR)</td><td>noon, dati</td></tr>
 <tr><td>kato anay</td><td>long ago</td><td>noong unang panahon</td></tr>
 <tr><td>masunod</td><td>next</td><td>susunod</td></tr>
 <tr><td>sa umabot nga buean</td><td>in the coming month</td><td>sa susunod na buwan</td></tr></table>
@@ -1171,7 +1171,7 @@ window.LESSONS = [
 <tr><td>patay</td><td>mamatay (kill)</td><td>mamamatay killer</td></tr></table>
 <p><i>Si Pedro owa mangayo it kwarta ay may ana man.</i> Pedro did not ask for money because he has his own. (p. 109)</p>
 <h3>maging-: become (p. 110)</h3>
-<p><i>nagin(g)-</i> real, <i>magin(g)-</i> unreal, on a noun or pronoun: <i>Buot nakon kunta magingpari.</i> I wanted to become a priest. (p. 111) · <i>Nagingunga nakon imaw.</i> He became my child. (p. 111). ◌ <i>Nagingkaeain imaw halin sadto</i>: he became different since then.</p>
+<p><i>nagin(g)-</i> real, <i>magin(g)-</i> unreal, on a noun or pronoun: <i>Buot nakon kunta magingpari.</i> I wanted to become a priest. (p. 111) · <i>Nagingunga nakon imaw.</i> He became my child. (p. 111). ◌ <i>Nagingkaeain imaw halin kato</i>: he became different since then.</p>
 <h3>mag-: a related pair (pp. 111–112)</h3>
 <p><i>mag-</i> + kin root = "are (related as)": <i>magasawa</i> husband and wife, <i>magina</i> mother and child, <i>magama</i> father and child, <i>magkampud</i> cousins, <i>magamigo</i> friends, <i>magkilaea</i> acquaintances; with <i>-eV-</i> for three or more, <i>magmaeanghod</i> siblings. <i>Nagkilaea sanda kahapon.</i> They met yesterday. (p. 112) · <i>Pagasawa nanda, nagdismayo ro nobya.</i> When they were married, the bride fainted. (p. 112)</p>
 <h3>makig- / makipag-: seeking to share (p. 113)</h3>
@@ -1287,7 +1287,7 @@ window.LESSONS = [
 <tr><td>anwang, ayam</td><td>carabao, dog</td><td>kalabaw, aso</td></tr></table>
 <h3>Frames</h3>
 <p><i>Ro andang baeay maeapit sa bukid pero maeayo sa banwa.</i> Their house is near the mountain but far from the town. (Z p. 166) · <i>Nakasubeang kami ni Henry sa tindahan.</i> We ran into Henry at the market. (Z p. 67) · <i>Mainit gid do sabaw.</i> The soup is very hot. (Z p. 175) · <i>Matsa maeamig ro tyempo makaron.</i> The weather seems cold now. (Z p. 175) · <i>Nagasimba ako adlaw-adlaw.</i> I go to church every day. (Z p. 62) · <i>Siin kamo nagapuyo? Maeayo sa ospital?</i> Where do you live? Far from the hospital? ◌</p>
-<div class="note">Social history in these words ◌: <i>Sin-o ro kaimaw ninyo sa baeay?</i> who is at home; <i>Ano ro inyong pangita, sa uma ukon sa dagat?</i> farming or fishing; <i>Pa-ano kamo nag-abot riya, sa jeep?</i> how did you get here; <i>Nagakaon kamo it tatlo ka beses sa isaea ka adlaw?</i> three meals a day.</div>`,
+<div class="note">Social history in these words ◌: <i>Sin-o ro kaimaw ninyo sa baeay?</i> who is at home; <i>Ano ro inyong pangita, sa uma ukon sa dagat?</i> farming or fishing; <i>Pa-ano kamo nag-abot riya, sa jeep?</i> how did you get here; <i>Nagakaon kamo it tatlong bisis sa isaea ka adlaw?</i> three meals a day.</div>`,
   quiz: [
     ['"Tindahan" in Aklanon means:', ['a sari-sari store only', 'market, store', 'kitchen', 'school'], 1, 'tindahan = market, store (SR; Z p. 71).'],
     ['Aklanon for "river" is:', ['ilog', 'suba', 'sapa', 'dagat'], 1, 'suba (Z p. 39); dagat = sea.'],
@@ -1416,7 +1416,7 @@ window.LESSONS = [
 <tr><td>baso, gaga, gig, loko</td><td>foolish, crazy (insulting)</td><td>gago, loko</td></tr></table>
 <h3>Frames</h3>
 <p><i>Mas makusog imaw sa anwang.</i> He is stronger than a carabao. (Z p. 178) · <i>Mataas imaw, kamana man ku anang ama.</i> He is as tall as his father. (Z p. 177) · <i>Kabuot ta kana!</i> He is so kind! (Z p. 168) · <i>Bisan manggaranon imaw, mapainubsanon ag mabuot imaw gihapon.</i> Even if he is rich, he is still humble and kind. (Z p. 211) · <i>Ano imaw nga klase it tawo sang-una, bago magsakit?</i> What kind of person was he before, before the illness? ◌</p>
-<div class="note">Premorbid personality from the family ◌: <i>Mahipos imaw ukon maeangas? Mabuot ukon pikon? Mahilig sa mga amigo ukon nagaisaea?</i> Quiet or lively? Kind or touchy? Sociable or solitary? Then the change: <i>Nag-eain imaw halin sadto?</i> Did he become different since then?</div>`,
+<div class="note">Premorbid personality from the family ◌: <i>Mahipos imaw ukon maeangas? Mabuot ukon pikon? Mahilig sa mga amigo ukon nagaisaea?</i> Quiet or lively? Kind or touchy? Sociable or solitary? Then the change: <i>Nag-eain imaw halin kato?</i> Did he become different since then?</div>`,
   quiz: [
     ['"Mataeaw" means:', ['tall', 'cowardly', 'fat', 'lazy'], 1, 'mataeaw = cowardly (Z p. 169).'],
     ['Which word means "stubborn"?', ['mabuot', 'sueopakton', 'maeangas', 'palhi'], 1, 'sueopakton (SR), also bingkoe.'],

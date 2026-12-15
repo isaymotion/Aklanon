@@ -3,6 +3,15 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.4.2', date: '2026-12-16', title: 'The eight later interview sections checked against the sources',
+    items: [
+      { type: 'correction', text: 'Words in the mania, anxiety, trauma and substance sections that are not in the Aklanon dictionary (Salas Reyes et al. 1969) were replaced with the attested forms: recently = karonday (not kang mga nagligad nga adlaw); before = kato anay (not sadto); more … than = mas … sa (not kaysa, Zorc p. 178); for example = pananglitan (not halimbawa, which the dictionary marks as Tagalog); special power = pinasahi nga gahom (not espesyal nga gahum); worried = nagahawag (not nagakabalaka); how many times = pilambisis, a few times = pila ka bisis, just once = sambisis lang (not beses); other people = iba nga tawo (not ibang tawo). The phrase order is unchanged, so flashcards keep their progress.' },
+      { type: 'correction', text: 'Changed likely replies, so a review flag on the old wording will not carry over: Kato anay huo, makaron owa eon; Pila ka bisis sa isaea ka semana; Sambisis lang sa isaea ka semana; Pila ka bisis sa isaea ka adlaw; Nagahawag ako; May misyon ako halin sa Makaako; Natabo eon raya kato anay, pero nag-ayad man.' },
+      { type: 'correction', text: 'Lessons: please is kon sarang or kon pwede, or anay (the dictionary marks palihog as Hiligaynon); since then = halin kato; how many times a week = Pilambisis sa isaea ka semana?; three times a day = tatlong bisis sa isaea ka adlaw.' },
+      { type: 'content', text: '4 dictionary entries checked against Salas Reyes et al.: pananglitan (for example), kon sarang (please, if possible), nagahawag (worried), dapat (should). Power is now spelled gahom everywhere (was gahum in one place).' }
+    ]
+  },
+  {
     version: '0.4.1', date: '2026-12-16', title: 'The first six interview sections checked against the sources',
     items: [
       { type: 'correction', text: 'The opening, history, depression, suicide, psychosis and closing sections were written before every word was checked against the Aklanon dictionary (Salas Reyes et al. 1969). They have now been checked, and words not found there were replaced: recently = karonday (not kang mga nagligad nga adlaw); before = kato anay (not sadto); concentrate = magpanumdum (not mag-pokus, halimbawa); a burden = maawat (paeas-anon means problems, worries); hope = pageaom (not paglaom); how many times = pilambisis (not pila ka beses); alone = saeanhon (not isaeahanon); bewitched = nabarang and an evil spirit = maeain nga kaeag (not kulam, ispirito); special = pinasahi (not espesyal); worried = nagahawag (not nagapabalaka); God = Makaako (not Ginoo); take care = Mag-andam (not Mag-amping); please = anay (not palihog); liwat (again) and sa palibot were dropped. The phrase order is unchanged, so flashcards keep their progress.' },

@@ -18,7 +18,7 @@ saeamat|thank you|interj|basics||SR ~p. 327 (saeamat; pasaeamat = to thank). l >
 saeamat gid|thank you very much|phr|basics|saeamat|Z also abo' nga saeamat = many thanks.|maraming salamat
 owa it anuman|you're welcome|phr|basics|||walang anuman
 pasensya|patience; sorry, bear with me|n|basics||Z.|pasensya
-palihog|please (request)|adv|basics||⚑ Not found in SR (0.3.3). In requests the attested softener is anay (Lingkod anay kamo, Z p. 68).|paki-
+palihog|please (request)|adv|basics||⚑ SR ~p. 292 marks palihog as Hiligaynon; Akl kon sarang, kon pwede (SR ~p. 143, 337) or anay (Lingkod anay kamo, Z p. 68).|paki-
 anay|first; please; for a moment|part|basics||Z. Lingkod anay kamo. Softens commands.|muna
 sige|okay; go ahead|interj|basics||Z (Sige lang).|sige
 kamusta|how are you; how is|phr|basics||Z (kamusta).|kumusta
@@ -120,7 +120,7 @@ adlaw-adlaw|every day|adv|time|adlaw||araw-araw
 permi|always|adv|time||SR ~p. 16, 24 (Permi ako nagakaon it humay). Spelled permi, not pirme.|palagi
 kon amat|sometimes; from time to time|adv|time||SR ~p. 142 (idm). SR gives kon kis-a as non-Aklanon with Akl: kon amat.|minsan
 paeangta|seldom; rarely; every now and then|adv|time||SR ~p. 289 (paeangta'). talagsa is Hiligaynon.|bihira
-sadto|before; back then|adv|time||⚑ Not found in SR (0.3.3); the attested form is kato anay (SR ~p. 131). Still used in the mania and substances sections.|noon
+sadto|before; back then|adv|time||⚑ Not found in SR (0.3.3); the attested form is kato anay (SR ~p. 131). No longer used in the phrase sections (0.4.2).|noon
 masunod|next; following|adj|time||Z.|susunod
 isaea|one|num|numbers||Z also sambato.|isa
 daywa|two|num|numbers||Z.|dalawa
@@ -214,7 +214,7 @@ huya|shame; face|n|emotions||Z.|hiya
 nahuhuya|ashamed; shy|adj|emotions|huya|SR ~p. 223 (makahuhuya' = shameful; mahuluy-on = shy).|nahihiya
 mingaw|lonely; missing someone|adj|emotions||Z.|nalulungkot; nangungulila
 kabalaka|worry|n|emotions||Shared with Hiligaynon; not in SR. Attested Aklanon root for worry: himud-os (SR ~p. 214).|pag-aalala
-nagakabalaka|worried|v|emotions|balaka||nag-aalala
+nagakabalaka|worried|v|emotions|balaka|⚑ Kalibo usage shared with Hiligaynon, not in SR; the attested form is nagahawag (hawag, SR ~p. 210).|nag-aalala
 kueba|fear; timidity; nervousness|n|emotions||SR ~p. 139 (kueba' n. fear, timidity; kueba' ST = be afraid, tremble; pakueba' = feel nervous). Not kulba.|kaba
 buang|crazy; insane (stigmatizing)|adj|mind||Avoid with patients. Not in SR, which lists loko/loka, bulangog, paltik.|baliw
 kaon|eat|v|verbs||Z. nagkaon, nagakaon, magakaon.|kain
@@ -309,7 +309,7 @@ gasto|expenses; spend|n|daily||Z (~p. 192). Nagsobra it gasto = overspent.|gasto
 baligya|sell|v|verbs||Z (~p. 91, ginbaligya).|benta
 basol|regret; blame|v|emotions||ginabasol = regrets, blames.|sisi
 sobra|too much; excess; more than|adj|quantity||Spanish loan, shared with Tagalog and Hiligaynon.|sobra
-gahum|power; authority|n|mind||SR ~p. 190 (gahom RV3 = govern, rule); Zorc writes mga gahom = powers (Z p. 132). Pinasahi nga gahom = special power. ⚑ spelled gahom in the psychosis section, gahum in mania.|kapangyarihan
+gahom|power; authority|n|mind||SR ~p. 190 (gahom RV3 = govern, rule); Zorc writes mga gahom = powers (Z p. 132). Pinasahi nga gahom = special power. Spelled gahom throughout since 0.4.2 (was gahum).|kapangyarihan
 maaeam|knowledgeable; clever|adj|adjectives|aeam|SR ~p. 44 (intelligent, bright, wise).|marunong
 misyon|mission|n|mind||Spanish loan; common grandiose theme.|misyon
 tunog|sound; noise|n|daily|||tunog
@@ -317,7 +317,7 @@ hueag|movement; move|n|verbs||Cognate of Hiligaynon hulag.|galaw
 sugal|gambling|n|daily||Spanish loan (jugar).|sugal
 kinaandan|usual; habitual; customary|adj|adjectives|anad|Indi kinaandan = not one's usual.|nakasanayan
 peligro|danger|n|adjectives||SR ~p. 305. In Aklanon delikado means fragile or touchy (SR ~p. 162), not dangerous; arisgado = risky.|panganib
-halin|from; since|prep|grammar||SR ~p. 203 (come from, originate). Halin sa Diyos = from God.|mula
+halin|from; since|prep|grammar||SR ~p. 203 (come from, originate). Halin sa Makaako = from God.|mula
 plano|plan|n|mind||SR ~p. 310 (plano = to plan).|plano
 palibot|surroundings; around|n|daily||Sa palibot = around (someone).|paligid
 pasikat|showy; acting above one's status|adj|people||Z (~p. 300). Family's word for grandiose behaviour.|mayabang
@@ -733,4 +733,9 @@ karonday|recently; lately|adv|time||SR ~p. 128 (contr. kurondaya). Replaces kang
 pinasahi|special|adj|adjectives||SR ~p. 235 (under ispisyal [Eng]: Akl pinasahi).|espesyal
 Makaako|God; the Redeemer|n|people||SR ~p. 42; Ampo-an ako sa Makaako = Pray to God for me (~p. 54). Ginoo was not found in SR.|Diyos
 andam|beware; be careful|v|verbs||SR ~p. 56 (RV3; SR marks aman as Hiligaynon with Akl andam). Mag-andam kamo = take care ◌.|mag-ingat
+# Part 10, 2026-12-16 (0.4.2): attested forms found while verifying the eight later sections.
+pananglitan|for example; for instance|n|basics||SR ~p. 335; SR ~p. 203 marks halimbawa as Tagalog with Akl pananglitan.|halimbawa
+kon sarang|if possible; please|expr|basics|sarang|SR ~p. 143, 337 (sarang RV3 = be able to). Sueat riya kon sarang = please write here ◌.|kung maaari
+nagahawag|worried; anxious|v|emotions|hawag|SR ~p. 210 (hawag ST2 = be anxious, worried). Replaces nagakabalaka.|nag-aalala
+dapat|should; ought to|v|grammar||SR ~p. 158 (Dapat nga ikaw magkangay kana = you should invite him).|dapat
 `);
