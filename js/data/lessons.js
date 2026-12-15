@@ -1790,10 +1790,10 @@ window.LESSONS = [
 <tr><td>Linda</td><td>Nagabugtaw ako it temprano ag indi eon makatueog.</td><td>I wake early and cannot go back to sleep.</td></tr>
 <tr><td>Dr</td><td>Mauno ro gana ninyo sa pagkaon? Nagniwang kamo?</td><td>How is your appetite? Have you lost weight?</td></tr>
 <tr><td>Linda</td><td>Owa ako it gana magkaon. Nagniwang ako.</td><td>I have no appetite. I have lost weight.</td></tr>
-<tr><td>Dr</td><td>Nalipay pa kamo sa mga butang nga ginakalipay ninyo sadto?</td><td>Do you still enjoy the things you used to enjoy?</td></tr>
+<tr><td>Dr</td><td>Nalipay pa kamo sa mga butang nga ginakalipay ninyo kato anay?</td><td>Do you still enjoy the things you used to enjoy?</td></tr>
 <tr><td>Linda</td><td>Owa eon ako it gana sa tanan. Gagaoy ako permi.</td><td>I have no interest in anything any more. I am always tired.</td></tr>
-<tr><td>Dr</td><td>Nagabatyag kamo nga may saea kamo, ukon nga paeas-anon kamo it iba?</td><td>Do you feel guilty, or that you are a burden to others?</td></tr>
-<tr><td>Linda</td><td>Paeas-anon lang ako sa pamilya ko.</td><td>I am just a burden to my family.</td></tr>
+<tr><td>Dr</td><td>Nagabatyag kamo nga may saea kamo, ukon nga maawat kamo sa iba?</td><td>Do you feel guilty, or that you are a burden to others?</td></tr>
+<tr><td>Linda</td><td>Maawat lang ako sa pamilya ko.</td><td>I am just a burden to my family.</td></tr>
 </table>
 <h3>Asking about suicide</h3>
 <table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
@@ -1801,7 +1801,7 @@ window.LESSONS = [
 <tr><td>Linda</td><td>Kon amat nagaisip ako nga mas mayad pa nga mapatay.</td><td>Sometimes I think it would be better to be dead.</td></tr>
 <tr><td>Dr</td><td>May plano kamo? Paano ninyo himuon?</td><td>Do you have a plan? How would you do it?</td></tr>
 <tr><td>Linda</td><td>Owa ako it plano.</td><td>I have no plan.</td></tr>
-<tr><td>Dr</td><td>Nagtinguha eon kamo sadto nga sakitan ro inyong kaugalingon?</td><td>Have you tried to hurt yourself before?</td></tr>
+<tr><td>Dr</td><td>Nagtinguha eon kamo kato anay nga sakitan ro inyong kaugalingon?</td><td>Have you tried to hurt yourself before?</td></tr>
 <tr><td>Linda</td><td>Owa.</td><td>No.</td></tr>
 <tr><td>Dr</td><td>Ano ro nagapabaskog kinyo hasta makaron?</td><td>What has kept you going until now?</td></tr>
 <tr><td>Linda</td><td>Tungod sa mga unga ko, indi ko mahimo.</td><td>Because of my children, I could not do it.</td></tr>
@@ -1811,10 +1811,10 @@ window.LESSONS = [
 <tr><td>Dr</td><td>Raya nga bueong hay para sa tueog ag sa pamatyag. Imnon ninyo kada gabii.</td><td>This medicine is for sleep and mood. Take it every night.</td></tr>
 <tr><td>Linda</td><td>Maintindihan ko.</td><td>I understand.</td></tr>
 <tr><td>Dr</td><td>Kon maggrabe, balik kamo eagi riya, ukon agto kamo sa ospital.</td><td>If it gets worse, come back right away or go to the hospital.</td></tr>
-<tr><td>Dr</td><td>Magkita kita liwat sa daywa ka semana.</td><td>We will see each other again in two weeks.</td></tr>
+<tr><td>Dr</td><td>Magkita kita sa daywa ka semana.</td><td>We will see each other in two weeks.</td></tr>
 <tr><td>Linda</td><td>Saeamat gid, Dok.</td><td>Thank you very much, Doc.</td></tr>
 </table>
-<div class="note">What to notice: <i>Gagaoy ako</i> is the stative of <i>gaoy</i> (SR ~p. 192); <i>kapoy</i> is Hiligaynon. <i>Temprano</i> (early) is a Spanish loan that SR lists (~p. 376). SR glosses <i>paeas-anon</i> as "problems, worries", so <i>Paeas-anon lang ako</i> is closer to "I am only a worry to them" ◌; either way, ask about suicide next. Crying is <i>tangis</i> in Aklanon; <i>hibi</i> is Hiligaynon.</div>`,
+<div class="note">What to notice: <i>Gagaoy ako</i> is the stative of <i>gaoy</i> (SR ~p. 192); <i>kapoy</i> is Hiligaynon. <i>Temprano</i> (early) is a Spanish loan that SR lists (~p. 376). For "burden" the lines use <i>maawat</i> (burdensome, a bother; SR ~p. 66): SR glosses <i>paeas-anon</i> as "problems, worries". Either way, ask about suicide next. Crying is <i>tangis</i> in Aklanon; <i>hibi</i> is Hiligaynon.</div>`,
   quiz: [
     ["\"Nagabugtaw ako it temprano ag indi eon makatueog\" points to:", ["trouble falling asleep", "early morning waking", "sleeping too much", "nightmares"], 1, "bugtaw = be awake (SR); temprano = early. Early waking is a melancholic feature."],
     ["Why does the doctor begin with \"Kon amat, kon amo raya ro pamatyag, nagaisip ro tawo…\"?", ["To change the subject", "To normalise the question before asking it directly", "To ask about other people", "To end the interview"], 1, "Normalisation first (Shea), then ask directly about plan and past attempts."],
@@ -1837,7 +1837,7 @@ window.LESSONS = [
 <table><tr><th>Who</th><th>Aklanon</th><th>English</th></tr>
 <tr><td>Dr</td><td>Kan-o nag-umpisa, Nay? Hinali ro pag-umpisa, ukon amat-amat?</td><td>When did it start? Did it start suddenly or slowly?</td></tr>
 <tr><td>Nanay</td><td>Amat-amat lang. Pila eon ka buean.</td><td>It came slowly. Several months now.</td></tr>
-<tr><td>Dr</td><td>Natabo eon raya sadto?</td><td>Has this happened before?</td></tr>
+<tr><td>Dr</td><td>Natabo eon raya kato anay?</td><td>Has this happened before?</td></tr>
 <tr><td>Nanay</td><td>Owa pa.</td><td>Not yet.</td></tr>
 <tr><td>Dr</td><td>Nagpa-doktor eon kamo, ukon nagpa-albularyo, para riya?</td><td>Have you seen a doctor or a healer for this?</td></tr>
 <tr><td>Nanay</td><td>Nagpa-albularyo kami anay.</td><td>We went to a folk healer first.</td></tr>

@@ -34,27 +34,27 @@ window.PSYCH_SECTIONS = [
     { en: 'Did it start suddenly or slowly?', f: 'Hinali ro pag-umpisa, ukon amat-amat?', c: 'Hinali ukon amat-amat?' },
     { en: 'Is it getting worse, better, or the same?', f: 'Nagagrabe, nagamayad, ukon pareho lang?', c: 'Nagagrabe, nagamayad, ukon pareho lang?' },
     { en: 'What happened before this started?', f: 'Ano ro natabo bago raya nag-umpisa?', c: 'Ano ro natabo bago raya nag-umpisa?' },
-    { en: 'Has this happened before?', f: 'Natabo eon raya sadto?', c: 'Natabo eon raya sadto?' },
+    { en: 'Has this happened before?', f: 'Natabo eon raya kato anay?', c: 'Natabo eon raya kato anay?' },
     { en: 'Have you seen a doctor or a healer for this?', f: 'Nagpa-doktor eon kamo, ukon nagpa-albularyo, para riya?', c: 'Nagpa-doktor ka eon ukon nagpa-albularyo para riya?', n: 'Ask about the albularyo without judgement; many families consult both.' },
     { en: 'Are you taking any medicine?', f: 'May ginainom kamo nga bueong?', c: 'May ginainom ka nga bueong?' },
     { en: 'How does this affect your work and your family?', f: 'Paano raya nakaapekto sa inyong trabaho ag pamilya?', c: 'Paano raya nakaapekto sa trabaho ag pamilya mo?' },
-    { en: 'Is there anything else bothering you?', f: 'May iba pa nga nagapabalaka kinyo?', c: 'May iba pa nga nagapabalaka kimo?' }
+    { en: 'Is there anything else bothering you?', f: 'Nagahawag pa kamo sa iba nga butang?', c: 'Nagahawag ka pa sa iba nga butang?' }
   ]
 },
 {
   id: 'depression', group: 'Interview', title: 'Depressed mood and SIGECAPS',
   intro: 'Mood, interest, sleep, appetite, energy, concentration, guilt and worthlessness. Keep each question to one symptom.',
   phrases: [
-    { en: 'How has your mood been lately?', f: 'Ano ro pamatyag ninyo kang mga nagligad nga adlaw?', c: 'Ano ro pamatyag mo kang mga nagligad nga adlaw?' },
+    { en: 'How has your mood been lately?', f: 'Ano ro pamatyag ninyo karonday?', c: 'Ano ro pamatyag mo karonday?' },
     { en: 'Have you been feeling sad or down?', f: 'Nagabatyag kamo it kasubo?', c: 'Masubo ka?' },
-    { en: 'Do you still enjoy the things you used to enjoy?', f: 'Nalipay pa kamo sa mga butang nga ginakalipay ninyo sadto?', c: 'Nalipay ka pa sa mga butang nga ginakalipay mo sadto?' },
+    { en: 'Do you still enjoy the things you used to enjoy?', f: 'Nalipay pa kamo sa mga butang nga ginakalipay ninyo kato anay?', c: 'Nalipay ka pa sa mga butang nga ginakalipay mo kato anay?' },
     { en: 'How is your sleep?', f: 'Mauno ro tueog ninyo?', c: 'Mauno ro tueog mo?' },
     { en: 'Do you have trouble falling asleep, or do you wake up too early?', f: 'Mabudlay kamo makatueog, ukon temprano kamo nagabugtaw?', c: 'Mabudlay ka makatueog, ukon temprano ka nagabugtaw?' },
     { en: 'How is your appetite? Have you lost weight?', f: 'Mauno ro gana ninyo sa pagkaon? Nagniwang kamo?', c: 'May gana ka magkaon? Nagniwang ka?' },
     { en: 'Do you feel tired all the time?', f: 'Permi kamo gagaoy?', c: 'Permi ka gagaoy?' },
-    { en: 'Is it hard to concentrate, for example when reading or watching TV?', f: 'Mabudlay kamo mag-pokus, halimbawa kon nagabasa ukon nagatan-aw it TV?', c: 'Mabudlay ka mag-pokus, halimbawa kon nagabasa ukon nagatan-aw TV?' },
-    { en: 'Do you feel guilty or feel that you are a burden?', f: 'Nagabatyag kamo nga may saea kamo, ukon nga paeas-anon kamo it iba?', c: 'Nagabatyag ka nga may saea ka, ukon nga paeas-anon ka it iba?' },
-    { en: 'Do you feel worthless or hopeless?', f: 'Nagabatyag kamo nga owa kamo it pueos, ukon owa eon it paglaom?', c: 'Nagabatyag ka nga owa ka it pueos, ukon owa eon it paglaom?' },
+    { en: 'Is it hard to concentrate, for example when reading or watching TV?', f: 'Mabudlay kamo magpanumdum kon nagabasa ukon nagatan-aw it TV?', c: 'Mabudlay ka magpanumdum kon nagabasa ukon nagatan-aw it TV?', n: 'panumdum = ponder, think, concentrate (SR ~p. 167, DV). Replaces mag-pokus and halimbawa, which are not in SR (0.3.3).' },
+    { en: 'Do you feel guilty or feel that you are a burden?', f: 'Nagabatyag kamo nga may saea kamo, ukon nga maawat kamo sa iba?', c: 'Nagabatyag ka nga may saea ka, ukon nga maawat ka sa iba?', n: 'maawat = burdensome, a bother (SR ~p. 66). paeas-anon in SR means problems, worries (0.3.3).' },
+    { en: 'Do you feel worthless or hopeless?', f: 'Nagabatyag kamo nga owa kamo it pueos, ukon owa eon it pageaom?', c: 'Nagabatyag ka nga owa ka it pueos, ukon owa eon it pageaom?', n: 'pageaom = hope (SR ~p. 180: baeangaw it pageaom, a rainbow of hope); paglaom is the Hiligaynon spelling (0.3.3).' },
     { en: 'Do you cry often these days?', f: 'Masunson kamo nagatangis makaron?', c: 'Masunson ka nagatangis makaron?', n: 'Cry = tangis (SR); hibi is Hiligaynon. Often = masunson (SR ~p. 258). Corrected 0.3.2.' },
     { en: 'On most days, how many hours do you sleep?', f: 'Sa masunson, pila ka oras ro tueog ninyo?', c: 'Pila ka oras ro tueog mo kada gabii?' }
   ]
@@ -67,14 +67,14 @@ window.PSYCH_SECTIONS = [
     { en: 'Have you had thoughts of hurting yourself?', f: 'May naisip kamo nga sakitan ro inyong kaugalingon?', c: 'May naisip ka nga sakitan ro imong kaugalingon?' },
     { en: 'Have you thought about ending your life?', f: 'Nagaisip kamo nga tapuson ro inyong kabuhi?', c: 'Nagaisip ka nga tapuson ro imong kabuhi?' },
     { en: 'When did you last have these thoughts?', f: 'Kan-o ro ulihi nga naisip ninyo raya?', c: 'Kan-o ro ulihi nga naisip mo raya?' },
-    { en: 'How often do these thoughts come?', f: 'Pila ka beses nagaabot raya nga isip?', c: 'Pila ka beses nagaabot raya nga isip?' },
+    { en: 'How often do these thoughts come?', f: 'Pilambisis nagaabot raya nga isip?', c: 'Pilambisis nagaabot raya nga isip?' },
     { en: 'Do you have a plan? How would you do it?', f: 'May plano kamo? Paano ninyo himuon?', c: 'May plano ka? Paano mo himuon?' },
     { en: 'Do you have the means to do it?', f: 'May paagi kamo nga himuon raya?', c: 'May paagi ka nga himuon raya?' },
-    { en: 'Have you tried to hurt yourself before?', f: 'Nagtinguha eon kamo sadto nga sakitan ro inyong kaugalingon?', c: 'Nagtinguha ka eon sadto nga sakitan ro imong kaugalingon?' },
+    { en: 'Have you tried to hurt yourself before?', f: 'Nagtinguha eon kamo kato anay nga sakitan ro inyong kaugalingon?', c: 'Nagtinguha ka eon kato anay nga sakitan ro imong kaugalingon?' },
     { en: 'What has kept you going until now?', f: 'Ano ro nagapabaskog kinyo hasta makaron?', c: 'Ano ro nagapabaskog kimo hasta makaron?', n: 'Protective factors: children, faith, family.' },
     { en: 'Is there anyone you can turn to when you feel this way?', f: 'May tawo nga mapaeapitan ninyo kon amo raya ro pamatyag ninyo?', c: 'May tawo nga mapaeapitan mo kon amo raya ro pamatyag mo?' },
     { en: 'Can you promise to tell someone right away if the thoughts come back?', f: 'Mapromisa kamo nga magsugid eagi sa isaea ka tawo kon magbalik raya nga isip?', c: 'Mapromisa ka nga magsugid eagi kon magbalik raya nga isip?' },
-    { en: 'Thank you for telling me. You are not alone in this.', f: 'Saeamat gid sa pagsugid kakon. Bukon kamo it isaeahanon riya.', c: 'Saeamat gid sa pagsugid. Bukon ka it isaeahanon riya.' }
+    { en: 'Thank you for telling me. You are not alone in this.', f: 'Saeamat gid sa pagsugid kakon. Bukon kamo saeanhon riya.', c: 'Saeamat gid sa pagsugid. Bukon ka saeanhon riya.' }
   ]
 },
 {
@@ -82,14 +82,14 @@ window.PSYCH_SECTIONS = [
   intro: 'Normalize, ask about each sense, then content, command quality and conviction. Distinguish culturally shared beliefs (aswang, kulam) from fixed idiosyncratic ones by asking what the family thinks.',
   phrases: [
     { en: 'Sometimes when people are under stress, they hear or see things others do not. Has that happened to you?', f: 'Kon amat, kon may stress ro tawo, may nababatian ukon nakikita imaw nga owa it iba nga nakabati ukon nakakita. Natabo raya kinyo?', c: 'Kon amat, kon may stress, may nababatian ukon nakikita ro tawo nga owa it iba nga nakabati ukon nakakita. Natabo raya kimo?' },
-    { en: 'Do you hear voices when no one is around?', f: 'May nababatian kamo nga boses kon owa it tawo sa palibot?', c: 'May nababatian ka nga boses kon owa it tawo?' },
+    { en: 'Do you hear voices when no one is around?', f: 'May nababatian kamo nga boses kon owa it tawo?', c: 'May nababatian ka nga boses kon owa it tawo?' },
     { en: 'What do the voices say?', f: 'Ano ro ginahambae it mga boses?', c: 'Ano ro ginahambae it mga boses?' },
     { en: 'Do the voices tell you to do something?', f: 'Ginasugo kamo it mga boses nga maghimo it butang?', c: 'Ginasugo ka it mga boses nga maghimo it butang?', n: 'Command hallucinations: ask what, and whether the patient feels able to resist.' },
     { en: 'Do you see things that other people cannot see?', f: 'May nakikita kamo nga indi makita it iba?', c: 'May nakikita ka nga indi makita it iba?' },
     { en: 'Do you feel that someone wants to harm you?', f: 'Nagabatyag kamo nga may gusto magsakit kinyo?', c: 'Nagabatyag ka nga may gusto magsakit kimo?' },
     { en: 'Do you feel that people are talking about you or watching you?', f: 'Nagabatyag kamo nga ginaistoryahan kamo ukon ginabantayan it mga tawo?', c: 'Nagabatyag ka nga ginaistoryahan ka ukon ginabantayan it mga tawo?' },
-    { en: 'Do you think someone has used sorcery or sent a spirit against you?', f: 'Nagaisip kamo nga may nagkulam kinyo, ukon may ispirito nga ginpadaea kinyo?', c: 'Nagaisip ka nga may nagkulam kimo, ukon may ispirito nga ginpadaea kimo?', n: 'kulam, aswang, ingkanto are in Zorc\'s dictionary. Ask: what does your family think?' },
-    { en: 'Do you have special powers or a special mission?', f: 'May espesyal kamo nga gahom ukon misyon?', c: 'May espesyal ka nga gahom ukon misyon?' },
+    { en: 'Do you think someone has used sorcery or sent a spirit against you?', f: 'Nagaisip kamo nga nabarang kamo, ukon may maeain nga kaeag nga ginpadaea kinyo?', c: 'Nagaisip ka nga nabarang ka, ukon may maeain nga kaeag nga ginpadaea kimo?', n: 'barang = be bewitched (SR ~p. 86); kaeag = soul, spirit (SR ~p. 119). kulam and ispirito are not in SR (0.3.3). Ask: what does your family think?' },
+    { en: 'Do you have special powers or a special mission?', f: 'May pinasahi kamo nga gahom ukon misyon?', c: 'May pinasahi ka nga gahom ukon misyon?' },
     { en: 'Does your family believe this too?', f: 'Nagapati man raya ro inyong pamilya?', c: 'Nagapati man raya ro pamilya mo?' },
     { en: 'How sure are you about this?', f: 'Pila ka sigurado kamo riya?', c: 'Sigurado ka gid riya?' }
   ]
@@ -103,9 +103,9 @@ window.PSYCH_SECTIONS = [
     { en: 'Here is what I think is happening.', f: 'Amo raya ro pagtan-aw ko sa nagakatabo.', c: 'Amo raya ro pagtan-aw ko sa nagakatabo.' },
     { en: 'This medicine is for sleep and mood. Take it every night.', f: 'Raya nga bueong hay para sa tueog ag sa pamatyag. Imnon ninyo kada gabii.', c: 'Raya nga bueong para sa tueog ag sa pamatyag. Imnon mo kada gabii.' },
     { en: 'If it gets worse, come back right away or go to the hospital.', f: 'Kon maggrabe, balik kamo eagi riya, ukon agto kamo sa ospital.', c: 'Kon maggrabe, balik ka eagi riya ukon agto sa ospital.' },
-    { en: 'We will see each other again in two weeks.', f: 'Magkita kita liwat sa daywa ka semana.', c: 'Magkita kita liwat sa daywa ka semana.' },
-    { en: 'Please bring your medicines next time.', f: 'Palihog daeha ro inyong mga bueong sa masunod.', c: 'Daeha ro mga bueong mo sa masunod.' },
-    { en: 'Take care. See you again.', f: 'Mag-amping kamo, Nay. Magkita kita liwat.', c: 'Amping. Magkita kita liwat.' }
+    { en: 'We will see each other again in two weeks.', f: 'Magkita kita sa daywa ka semana.', c: 'Magkita kita sa daywa ka semana.' },
+    { en: 'Please bring your medicines next time.', f: 'Daeha anay ro inyong mga bueong sa masunod.', c: 'Daeha ro mga bueong mo sa masunod.' },
+    { en: 'Take care. See you again.', f: 'Mag-andam kamo, Nay. Magkita kita sa masunod.', c: 'Mag-andam ka. Magkita kita sa masunod.', n: 'andam = be careful, beware (SR ~p. 56); SR marks aman as Hiligaynon. amping and liwat were not found in SR (0.3.3).' }
   ]
 },
 {

@@ -3,6 +3,15 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '0.4.1', date: '2026-12-16', title: 'The first six interview sections checked against the sources',
+    items: [
+      { type: 'correction', text: 'The opening, history, depression, suicide, psychosis and closing sections were written before every word was checked against the Aklanon dictionary (Salas Reyes et al. 1969). They have now been checked, and words not found there were replaced: recently = karonday (not kang mga nagligad nga adlaw); before = kato anay (not sadto); concentrate = magpanumdum (not mag-pokus, halimbawa); a burden = maawat (paeas-anon means problems, worries); hope = pageaom (not paglaom); how many times = pilambisis (not pila ka beses); alone = saeanhon (not isaeahanon); bewitched = nabarang and an evil spirit = maeain nga kaeag (not kulam, ispirito); special = pinasahi (not espesyal); worried = nagahawag (not nagapabalaka); God = Makaako (not Ginoo); take care = Mag-andam (not Mag-amping); please = anay (not palihog); liwat (again) and sa palibot were dropped. The phrase order is unchanged, so flashcards keep their progress.' },
+      { type: 'correction', text: 'Changed likely replies, so a review flag on the old wording will not carry over: Natabo eon raya kato anay; Indi ako makapanumdum; Maawat lang ako sa pamilya ko; Owa eon it pageaom; Nagtinguha ako kato anay; Nahadlok ako sa Makaako; Nabarang ako; Pilambisis ko imnon?; Owa ako it amo raya nga isip.' },
+      { type: 'content', text: '6 dictionary entries checked against Salas Reyes et al.: pageaom (hope), maawat (burdensome), karonday (recently), pinasahi (special), Makaako (God), andam (be careful). sadto, palihog and boses are now flagged ⚑ (not found); kabuhi now cites Zorc; panumdum also gives concentrate.' },
+      { type: 'update', text: 'The two worked consultations (a woman who is always sad, a young man who hears voices) use the corrected lines.' }
+    ]
+  },
+  {
     version: '0.4.0', date: '2026-12-15', title: 'Colour themes',
     items: [
       { type: 'feature', text: 'Colour themes: tap Aa to pick one of 12 colours for the app — App colour, Pocket LCD, 8-bit Red, Indigo, Pastel, Sepia, High contrast, OLED black, Ube, Mango, Jeepney and Manila Bay sunset. Each works in light and dark mode (Pocket LCD is light only, OLED black is dark only). Your choice is saved on this device and in backups.' }

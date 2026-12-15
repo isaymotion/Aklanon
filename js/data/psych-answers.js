@@ -84,7 +84,7 @@ window.PSYCH_ANSWERS = {
       ['Amat-amat lang.', 'It came slowly.'],
       ['Nagagrabe.', 'It is getting worse.'],
       ['Pareho lang.', 'It\'s the same.'],
-      ['Natabo eon raya sadto.', 'This has happened before.', 'Ask about previous episodes and treatment.'],
+      ['Natabo eon raya kato anay.', 'This has happened before.', 'Ask about previous episodes and treatment.'],
       ['Nagpa-albularyo kami anay.', 'We went to a folk healer first.'],
       ['Owa ako it ginainom nga bueong.', 'I\'m not taking any medicine.'],
       ['Indi eon ako makatrabaho.', 'I can\'t work anymore.', 'Functional impairment.']
@@ -97,21 +97,21 @@ window.PSYCH_ANSWERS = {
       ['Owa ako it gana magkaon.', 'I have no appetite.'],
       ['Nagniwang ako.', 'I lost weight.'],
       ['Gagaoy ako permi.', 'I\'m tired all the time.'],
-      ['Indi ako makapokus.', 'I can\'t concentrate.'],
-      ['Paeas-anon lang ako sa pamilya ko.', 'I\'m just a burden to my family.', 'Worthlessness; screen suicide risk now.'],
-      ['Owa eon it paglaom.', 'There is no hope anymore.', 'Hopelessness; screen suicide risk now.'],
+      ['Indi ako makapanumdum.', 'I can\'t concentrate.'],
+      ['Maawat lang ako sa pamilya ko.', 'I\'m just a burden to my family.', 'Worthlessness; screen suicide risk now.'],
+      ['Owa eon it pageaom.', 'There is no hope anymore.', 'Hopelessness; screen suicide risk now.'],
       ['Permi ako nagatangis.', 'I cry all the time.']
     ],
     suicide: [
-      ['Owa ako it amo ria nga isip.', 'I have no such thoughts.'],
+      ['Owa ako it amo raya nga isip.', 'I have no such thoughts.'],
       ['Kon amat nagaisip ako nga mas mayad pa nga mapatay.', 'Sometimes I think it would be better to be dead.', 'Passive ideation; explore plan, intent, means.'],
       ['Gusto ko eon lang matueog ag indi eon magbugtaw.', 'I just want to sleep and not wake up.', 'Passive death wish.'],
       ['Nagaisip ako nga tapuson ro kabuhi ko.', 'I think about ending my life.', 'Active ideation; assess plan and means now.'],
       ['May plano ako.', 'I have a plan.', 'High risk; ask how, when, access to means.'],
       ['Owa ako it plano.', 'I have no plan.'],
-      ['Nagtinguha ako sadto.', 'I tried before.', 'Past attempt; strongest predictor. Get details.'],
+      ['Nagtinguha ako kato anay.', 'I tried before.', 'Past attempt; strongest predictor. Get details.'],
       ['Tungod sa mga unga ko, indi ko mahimo.', 'Because of my children, I couldn\'t do it.', 'Protective factor.'],
-      ['Nahadlok ako sa Ginoo.', 'I\'m afraid of God.', 'Protective factor (faith).'],
+      ['Nahadlok ako sa Makaako.', 'I\'m afraid of God.', 'Protective factor (faith).'],
       ['Indi ko gusto mag-istorya riya.', 'I don\'t want to talk about this.', 'Do not drop it; return via a nurse who speaks Aklanon.']
     ],
     psychosis: [
@@ -121,7 +121,7 @@ window.PSYCH_ANSWERS = {
       ['May nakikita ako nga itom nga tawo.', 'I see a dark figure.'],
       ['May gusto magsakit kakon.', 'Someone wants to harm me.', 'Persecutory content.'],
       ['Ginaistoryahan ako it mga tawo.', 'People are talking about me.', 'Ideas of reference.'],
-      ['Ginkulam ako.', 'Someone put a curse on me.', 'Culturally shared or delusional? Ask the family.'],
+      ['Nabarang ako.', 'I\'ve been bewitched.', 'Culturally shared or delusional? Ask the family.'],
       ['May aswang sa baeay namon.', 'There is an aswang in our house.', 'Folk belief vs delusion; check conviction and family view.'],
       ['Owa nagapati ro pamilya ko.', 'My family doesn\'t believe me.'],
       ['Sigurado gid ako.', 'I\'m completely sure.', 'Fixed conviction.']
@@ -231,7 +231,7 @@ window.PSYCH_ANSWERS = {
     closing: [
       ['Owa ako it pangutana.', 'I have no questions.'],
       ['Pila ro bayad it bueong?', 'How much does the medicine cost?', 'Cost barrier; discuss generics or free supply.'],
-      ['Pila ka beses ko imnon?', 'How many times do I take it?'],
+      ['Pilambisis ko imnon?', 'How many times do I take it?'],
       ['Mabalik ako sa masunod nga semana.', 'I\'ll come back next week.'],
       ['Indi ako makabalik, maeayo ro baeay namon.', 'I can\'t come back, our house is far.', 'Access barrier; consider longer follow-up interval or RHU link.'],
       ['Saeamat gid, Dok.', 'Thank you very much, Doc.'],

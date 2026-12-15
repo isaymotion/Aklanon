@@ -18,7 +18,7 @@ saeamat|thank you|interj|basics||SR ~p. 327 (saeamat; pasaeamat = to thank). l >
 saeamat gid|thank you very much|phr|basics|saeamat|Z also abo' nga saeamat = many thanks.|maraming salamat
 owa it anuman|you're welcome|phr|basics|||walang anuman
 pasensya|patience; sorry, bear with me|n|basics||Z.|pasensya
-palihog|please (request)|adv|basics|||paki-
+palihog|please (request)|adv|basics||⚑ Not found in SR (0.3.3). In requests the attested softener is anay (Lingkod anay kamo, Z p. 68).|paki-
 anay|first; please; for a moment|part|basics||Z. Lingkod anay kamo. Softens commands.|muna
 sige|okay; go ahead|interj|basics||Z (Sige lang).|sige
 kamusta|how are you; how is|phr|basics||Z (kamusta).|kumusta
@@ -120,7 +120,7 @@ adlaw-adlaw|every day|adv|time|adlaw||araw-araw
 permi|always|adv|time||SR ~p. 16, 24 (Permi ako nagakaon it humay). Spelled permi, not pirme.|palagi
 kon amat|sometimes; from time to time|adv|time||SR ~p. 142 (idm). SR gives kon kis-a as non-Aklanon with Akl: kon amat.|minsan
 paeangta|seldom; rarely; every now and then|adv|time||SR ~p. 289 (paeangta'). talagsa is Hiligaynon.|bihira
-sadto|before; back then|adv|time|||noon
+sadto|before; back then|adv|time||⚑ Not found in SR (0.3.3); the attested form is kato anay (SR ~p. 131). Still used in the mania and substances sections.|noon
 masunod|next; following|adj|time||Z.|susunod
 isaea|one|num|numbers||Z also sambato.|isa
 daywa|two|num|numbers||Z.|dalawa
@@ -194,7 +194,7 @@ isip|mind; thought|n|mind|||isip
 huna-huna|mind; thinking|n|mind||SR ~p. 200 lists Akl: isip, huna'-huna', paino-ino for "idea".|isip
 kaeag|soul; spirit|n|mind|||kaluluwa
 damgo|dream|n|mind||SR ~p. 156 (damgohanon = aspirations; cf. damgo).|panaginip
-boses|voice|n|mind|||boses
+boses|voice|n|mind||⚑ Spanish loan; no SR entry found (0.3.3). SR has an example under baskog that may read Mabaskog ro tingog (His voice is loud, ~p. 88) but the OCR is damaged.|boses
 sakit|pain; illness|n|health||SR ~p. 326.|sakit
 masakit|painful; sick|adj|health|sakit|SR ~p. 326.|masakit
 eagnat|fever|n|health||Z.|lagnat
@@ -247,7 +247,7 @@ isip|think|v|verbs||mag-isip, nagaisip.|isip
 lipat|forget; leave behind|v|verbs||Z (hilipatan); SR ~p. 246 (lipat RV3). Hiligaynon limot is not Aklanon.|limot
 dumdum|remember; keep in mind|v|verbs||SR ~p. 167 (dumdum RV1); also padumdum = remind. Spelled dumdum.|alala
 patay|die; dead|v|verbs||Z (patay).|patay
-kabuhi|life|n|mind|buhi||buhay
+kabuhi|life|n|mind|buhi|Z p. 180 (… ring kabuhi, grammar example); pagkabuhi Z p. 136.|buhay
 buhi|alive; live|adj|mind||SR ~p. 106 (buhi' = alive, opp. patay).|buhay
 sakit sa ueo|headache|phr|health|sakit||sakit ng ulo
 hilo|become dizzy; feel faint|v|health||SR ~p. 213 (hilo ST2); also mabuyog = dizzy (~p. 114). lipong is Hiligaynon.|hilo
@@ -309,7 +309,7 @@ gasto|expenses; spend|n|daily||Z (~p. 192). Nagsobra it gasto = overspent.|gasto
 baligya|sell|v|verbs||Z (~p. 91, ginbaligya).|benta
 basol|regret; blame|v|emotions||ginabasol = regrets, blames.|sisi
 sobra|too much; excess; more than|adj|quantity||Spanish loan, shared with Tagalog and Hiligaynon.|sobra
-gahum|power; authority|n|mind||SR ~p. 190 (gahom RV3 = govern, rule). Espesyal nga gahum = special power.|kapangyarihan
+gahum|power; authority|n|mind||SR ~p. 190 (gahom RV3 = govern, rule); Zorc writes mga gahom = powers (Z p. 132). Pinasahi nga gahom = special power. ⚑ spelled gahom in the psychosis section, gahum in mania.|kapangyarihan
 maaeam|knowledgeable; clever|adj|adjectives|aeam|SR ~p. 44 (intelligent, bright, wise).|marunong
 misyon|mission|n|mind||Spanish loan; common grandiose theme.|misyon
 tunog|sound; noise|n|daily|||tunog
@@ -525,7 +525,7 @@ malisod|difficult|adj|adjectives|lisod|Z p. 174 (degree chart); kalisod = very d
 maeumo|easy|adj|adjectives||Z p. 174, 184 (maeumo = easily).|madali
 pangalisod|suffering; hardship|n|emotions|lisod|Z p. 43, 136 (pang- + kalisod).|paghihirap
 pangabudlay|difficulties; toil|n|emotions|budlay|Z p. 136.|paghihirap
-panumdum|thinking; thought|n|mind|dumdum|Z p. 42 (pang- + dumdum).|pag-iisip
+panumdum|thinking; thought; concentrate|n|mind|dumdum|Z p. 42 (pang- + dumdum); SR ~p. 167 (DV) = to ponder, think, concentrate. magpanumdum ◌.|pag-iisip
 pagdumdum|thought; remembering|n|mind|dumdum|Z p. 135.|pag-alala
 paghigugma|love|n|emotions|higugma|Z p. 135, 89 (paghigugma it Dyos).|pag-ibig
 pagkatawo|character; personality|n|mind|tawo|Z p. 38, 135.|pagkatao
@@ -726,4 +726,11 @@ amat-amat|little by little; slowly|adv|time|amat|SR ~p. 52 (amat RV1 = do bit by
 bugtaw|be awake; wake up|v|daily||SR ~p. 105 (RV6; opp. tueog). nagabugtaw = wakes up.|gising
 tinguha|try hard; attempt|v|verbs||SR ~p. 378 (RV1). nagtinguha = tried, attempted.|tangka
 sigurado|certainly; sure|adv|basics||SR ~p. 341 [Sp] (modal particle; Z p. 207).|sigurado
+# Part 9, 2026-12-16 (0.3.3): replacements found while verifying the six earliest sections against SR.
+pageaom|hope|n|emotions|eaom|SR ~p. 180 (eaom RV3 = think hard, hope for; baeangaw it pageaom = a rainbow of hope). paglaom is Hiligaynon.|pag-asa
+maawat|burdensome; a bother|adj|emotions|awat|SR ~p. 66 (awat RV1 = bother, be a burden). Maawat lang ako = I'm just a bother ◌.|pabigat
+karonday|recently; lately|adv|time||SR ~p. 128 (contr. kurondaya). Replaces kang mga nagligad nga adlaw.|kamakailan
+pinasahi|special|adj|adjectives||SR ~p. 235 (under ispisyal [Eng]: Akl pinasahi).|espesyal
+Makaako|God; the Redeemer|n|people||SR ~p. 42; Ampo-an ako sa Makaako = Pray to God for me (~p. 54). Ginoo was not found in SR.|Diyos
+andam|beware; be careful|v|verbs||SR ~p. 56 (RV3; SR marks aman as Hiligaynon with Akl andam). Mag-andam kamo = take care ◌.|mag-ingat
 `);
