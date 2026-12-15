@@ -64,3 +64,9 @@ Moved out of HANDOFF.md on 2026-11-19 to keep the handoff short. Newest at the b
 - convo-depression and convo-psychosis built only from existing section lines (small person changes ◌, e.g. ako→imaw). Before writing, every word of the depression/suicide/psychosis lines was checked against the app dictionary headwords (node script: load dict-core/clinical + phrases/answers, print tokens that are not headwords or roots), then the doubtful roots through verify_dict.py and gloss greps. That pass found the unattested words listed in HANDOFF §7 item 2; the lessons avoid them except paeas-anon (glossed in the note) and boses (loan).
 - Traps: lipay heads as abscess in SR, but malipay/kalipay = happy/joy are fine; masunson (often) is attested, madalas/kaysa are not; kulam is in neither source (the dict note had wrongly said Z.); barang ST4 = be bewitched.
 - check_sw.py was not run: the isaymotion-app-design skill scripts were not on disk this session; no new js file was added, so the precache list is unchanged.
+
+## Note, 16 Dec 2026 (version 0.4.1)
+- Fresh clone /home/claude/akl4 + worktree /home/claude/akl4-devtools; baseline clean (45/1222/14/181, bad 0, lessons>=4: 29). main was already at 0.4.0 (colour themes, another session), so this release is 0.4.1.
+- Verified opening/hpi/depression/suicide/psychosis/closing: unlisted_words.js → roots TSV → verify_dict.py → gloss regex search for every MISS. Replacements and kept loans are in HANDOFF §6. Ad-hoc lookup helper used: pat() from verify_dict.py on both OCR files, plus regex on English glosses.
+- Traps: sadto, liwat, amping, palihog, ginoo, halimbawa, paagi, palibot, ispirito, kulam, grabe, apekto not found; intindi is [Sp] in SR but Indi nakon maintindihan is an SR example; ria is not a demonstrative (raya is); bisis already gave pilambisis.
+- After: 45/1228/14/181, ERRORS [], bad 0, 29, glyphs missing 0, playthrough 10/10 ×4. check_sw.py not on disk (no new js file).
