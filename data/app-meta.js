@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'Mag-istorya Kita',
   short: 'Mag-istorya Kita',
   tagline: 'Aklanon for the psychiatric interview',
-  version: '0.5.1',
+  version: '0.6.0',
   repo: 'Aklanon',
   updated: 'December 2026',
   author: 'Isabella Navarro, MD',

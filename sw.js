@@ -2,9 +2,9 @@
    All isaymotion apps share one origin (isaymotion.github.io), so this worker only ever deletes caches that
    start with its own PREFIX. 'magistorya-audio' will hold recorded clips (future pack) and is kept across versions. */
 const PREFIX = 'magistorya-';
-const VERSION = PREFIX + '0.5.1';
+const VERSION = PREFIX + '0.6.0';
 const KEEP = ['magistorya-audio'];
-const FILES = [
+const FILES = ['./js/offline.js', './offline-files.json', 
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'data/app-meta.js', 'data/changelog.js', 'data/hospital.js', 'data/strings.js',
   'js/data/dict-core.js', 'js/data/dict-clinical.js', 'js/data/lessons.js', 'js/data/psych-phrases.js', 'js/data/psych-answers.js', 'js/data/drills.js', 'js/data/drills-2.js', 'js/data/numbers.js',
