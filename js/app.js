@@ -36,6 +36,7 @@
 
   /* ---------- Routes ---------- */
   const routes = [
+    [/^\/how-to-use(?:\/(?<id>[\w-]+))?$/, (el, p) => { el.innerHTML = HowTo.page(p.id); }, 'how-to-use'],
     [/^\/$/, V.home, 'home'],
     [/^\/search$/, V.search, ''],
     [/^\/dict$/, V.dict, 'dict'],
@@ -64,7 +65,7 @@
     [/^\/new$/, V.whatsnew, 'new'],
     [/^\/about$/, V.about, 'about']
   ];
-  const TITLES = { home: '', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', numbers: 'Numbers, dates and time', immersion: 'Immersion', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
+  const TITLES = { home: '', 'how-to-use': 'How to Use', practice: 'Practice', dict: 'Dictionary', flash: 'Flashcards', drills: 'Grammar drills', vocab: 'Vocabulary practice', numbers: 'Numbers, dates and time', immersion: 'Immersion', lessons: 'Lessons', psych: 'Psychiatry', review: 'For review', progress: 'Progress', settings: 'Settings', new: "What's New", about: 'About' };
 
   /* ---------- Navigation: one grouped list for the desktop rail, the phone drawer (More) and the #/more page ----------
      [key, href, label, icon]. Group labels are shell strings (data/strings.js); item labels are the app's own. */
@@ -74,7 +75,7 @@
     ['nav.learn', [['lessons', '#/lessons', 'Lessons', icons.lesson], ['dict', '#/dict', 'Dictionary', icons.book]]],
     ['nav.drill', [['flash', '#/flash', 'Flashcards', icons.cards], ['drills', '#/drills', 'Grammar drills', icons.spark], ['vocab', '#/vocab', 'Vocabulary practice', icons.book], ['immersion', '#/immersion', 'Immersion', icons.sound]]],
     ['nav.interview', [['psych', '#/psych', 'Psychiatry ' + LANG.name, icons.brain]].concat(PSY_PRACTICE)],
-    ['nav.app', [['progress', '#/progress', 'Progress', icons.chart], ['review', '#/review', 'For review', icons.flag], ['settings', '#/settings', 'Settings', icons.gear], ['new', '#/new', "What's New", icons.spark], ['about', '#/about', 'About', icons.info]]]
+    ['nav.app', [['how-to-use', '#/how-to-use', 'How to Use', '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2.9-1.2 1.8M12 16.8v.2"/></svg>'], ['progress', '#/progress', 'Progress', icons.chart], ['review', '#/review', 'For review', icons.flag], ['settings', '#/settings', 'Settings', icons.gear], ['new', '#/new', "What's New", icons.spark], ['about', '#/about', 'About', icons.info]]]
   ];
   App.NAV = NAV;
   const NAV_HREFS = NAV.reduce((a, g) => a.concat(g[1].map((i) => i[1])), []);
@@ -213,7 +214,7 @@
   };
   routes.push([/^\/more$/, V.more, 'more']);
   routes.push([/^\/practice$/, V.practice, 'practice']);
-  const MORE_KEYS = ['dict', 'drills', 'vocab', 'numbers', 'immersion', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
+  const MORE_KEYS = ['how-to-use', 'dict', 'drills', 'vocab', 'numbers', 'immersion', 'lessons', 'review', 'progress', 'settings', 'new', 'about', 'more'];
 
   /* ---------- Header height -> --top (the search drops to a second row on phones) ---------- */
   function setTopVar() { const h = $('.topbar'); if (h) root.style.setProperty('--top', h.offsetHeight + 'px'); }
@@ -266,7 +267,7 @@
     document.querySelectorAll('#tabbar [data-nav]').forEach((a) => { const on = a.dataset.nav === key || (a.dataset.nav === 'more' && MORE_KEYS.includes(key)); a.classList.toggle('on', on); if (on && a.tagName === 'A') a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     document.title = (TITLES[key] ? TITLES[key] + ' · ' : '') + (META.name || '');
     App.decorate(view, path, q, key);
-    if (key && key !== 'home' && key !== 'more' && key !== '') { // remember the last pages visited for the More screen and drawer
+    if (key && key !== 'how-to-use' && !(window.HowTo && HowTo.running()) && key !== 'home' && key !== 'more' && key !== '') { // remember the last pages visited for the More screen and drawer
       const h1 = view.querySelector('h1'); const title = (h1 ? h1.textContent : TITLES[key] || key).trim().slice(0, 40);
       const hash = '#' + path + (q && Object.keys(q).length && !q.p ? '?' + new URLSearchParams(q) : '');
       App.state.recent = [{ hash, title, sec: App._section || '' }].concat((App.state.recent || []).filter((r) => r.hash !== hash)).slice(0, 8); App.save(); fillRecent();
@@ -285,7 +286,7 @@
   /* ---------- Breadcrumbs and pins, the same on every page ----------
      A view that draws its own .breadcrumb keeps it. Otherwise a deep page (two or more path segments) gets
      "Section / Page" built from the route, and nested practice pages get their list page in between. */
-  const NO_PIN = new Set(['home', 'more', 'search', 'settings', 'progress', 'new', 'about', '']);
+  const NO_PIN = new Set(['how-to-use', 'home', 'more', 'search', 'settings', 'progress', 'new', 'about', '']);
   App.decorate = (view, path, q, key) => {
     const h1 = view.querySelector('h1');
     App._section = TITLES[key] || '';
